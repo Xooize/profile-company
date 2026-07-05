@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Hubungi PoskoInsight — Tim kami siap membantu pertanyaan seputar produk, harga, dan kerja sama untuk UMKM Indonesia."
+    />
+    <title>Kontak Kami — PoskoInsight</title>
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+    <link rel="stylesheet" href="css/pages/contact.css" />
+    <link rel="stylesheet" href="css/scroll-reveal.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="navbar__inner">
+        <a
+          href="index.html"
+          class="navbar__logo"
+          aria-label="PoskoInsight - Halaman utama"
+        >
+          <img
+            src="assets/logo/logo.png"
+            alt=""
+            class="navbar__logo-img"
+            width="36"
+            height="36"
+            aria-hidden="true"
+          />
+          <span class="navbar__logo-text">PoskoInsight</span>
+        </a>
+        <ul class="navbar__menu" role="list">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="product.html" class="navbar__link">Produk</a></li>
+          <li><a href="pricing.html" class="navbar__link">Pricing</a></li>
+          <li><a href="about.html" class="navbar__link">Tentang</a></li>
+          <li>
+            <a
+              href="contact.html"
+              class="navbar__link active"
+              aria-current="page"
+              >Kontak</a
+            >
+          </li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="#" class="btn btn--primary btn--sm navbar__cta"
+            >Coba Gratis</a
+          >
+          <button
+            class="navbar__hamburger"
+            id="hamburger-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU DRAWER -->
+    <div
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu navigasi mobile"
+    >
+      <div class="mobile-menu__overlay" id="mobile-menu-overlay"></div>
+      <div class="mobile-menu__drawer">
+        <div class="mobile-menu__header">
+          <a href="index.html" class="mobile-menu__logo">
+            <img
+              src="assets/logo/logo.png"
+              alt=""
+              class="mobile-menu__logo-img"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            />
+            <span class="mobile-menu__logo-text">PoskoInsight</span>
+          </a>
+          <button
+            class="mobile-menu__close"
+            id="mobile-menu-close"
+            aria-label="Tutup menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-menu__nav" role="list">
+          <li>
+            <a href="index.html" class="mobile-menu__nav-link">Beranda</a>
+          </li>
+          <li>
+            <a href="product.html" class="mobile-menu__nav-link">Produk</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="mobile-menu__nav-link">Pricing</a>
+          </li>
+          <li>
+            <a href="about.html" class="mobile-menu__nav-link">Tentang</a>
+          </li>
+          <li>
+            <a href="contact.html" class="mobile-menu__nav-link active"
+              >Kontak</a
+            >
+          </li>
+        </ul>
+        <div class="mobile-menu__cta">
+          <a href="#" class="btn btn--primary btn--full">Coba Gratis 7 Hari</a>
+          <a href="contact.html" class="btn btn--outline btn--full"
+            >Hubungi Kami</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ===================== HERO ===================== -->
+      <section
+        class="contact-hero overflow-guard"
+        aria-label="Hubungi PoskoInsight"
+      >
+        <div class="contact-hero__bg-grid" aria-hidden="true"></div>
+        <div class="contact-hero__inner">
+          <div class="contact-hero__eyebrow fade-up">
+            <span class="contact-hero__eyebrow-line"></span>
+            <span class="contact-hero__eyebrow-text"
+              >Kontak Kami · PoskoInsight</span
+            >
+          </div>
+          <h1 class="contact-hero__title fade-up" data-delay="100">
+            Ada pertanyaan?<br />
+            <span class="contact-hero__title-accent">Kami siap bantu.</span>
+          </h1>
+          <p
+            class="contact-hero__subtitle fade-up scroll-reveal"
+            data-delay="200"
+          >
+            Mau tanya soal fitur, harga, atau butuh bantuan onboarding tim kamu?
+            Isi form di bawah atau hubungi kami langsung — biasanya kami balas
+            dalam 1x24 jam kerja.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== FORM + INFO KONTAK ===================== -->
+      <section
+        class="contact-main overflow-guard"
+        aria-label="Form dan informasi kontak"
+      >
+        <div class="contact-main__inner">
+          <!-- FORM -->
+          <div class="contact-form-card fade-up">
+            <div class="contact-form-card__header">
+              <span class="section-label">Kirim Pesan</span>
+              <h2 class="contact-form-card__title">
+                Ceritakan kebutuhan bisnismu
+              </h2>
+              <p class="contact-form-card__desc">
+                Isi form di bawah, tim kami akan menghubungi kamu secepatnya.
+              </p>
+            </div>
+
+            <form
+              class="contact-form"
+              id="contact-form"
+              novalidate
+              aria-label="Form kontak"
+            >
+              <div class="contact-form__row">
+                <div class="contact-form__field">
+                  <label for="cf-name" class="contact-form__label"
+                    >Nama Lengkap</label
+                  >
+                  <input
+                    type="text"
+                    id="cf-name"
+                    name="name"
+                    class="contact-form__input"
+                    placeholder="Nama kamu"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="contact-form__error" data-error-for="cf-name"
+                    >Nama wajib diisi.</span
+                  >
+                </div>
+                <div class="contact-form__field">
+                  <label for="cf-email" class="contact-form__label"
+                    >Email</label
+                  >
+                  <input
+                    type="email"
+                    id="cf-email"
+                    name="email"
+                    class="contact-form__input"
+                    placeholder="nama@email.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="contact-form__error" data-error-for="cf-email"
+                    >Masukkan email yang valid.</span
+                  >
+                </div>
+              </div>
+
+              <div class="contact-form__row">
+                <div class="contact-form__field">
+                  <label for="cf-phone" class="contact-form__label"
+                    >Nomor WhatsApp
+                    <span class="optional">(opsional)</span></label
+                  >
+                  <input
+                    type="tel"
+                    id="cf-phone"
+                    name="phone"
+                    class="contact-form__input"
+                    placeholder="08xx-xxxx-xxxx"
+                    autocomplete="tel"
+                  />
+                </div>
+                <div class="contact-form__field">
+                  <label for="cf-topic" class="contact-form__label"
+                    >Topik</label
+                  >
+                  <select
+                    id="cf-topic"
+                    name="topic"
+                    class="contact-form__input contact-form__select"
+                    required
+                  >
+                    <option value="" selected disabled>Pilih topik</option>
+                    <option value="demo">Jadwalkan Demo Produk</option>
+                    <option value="pricing">Tanya Harga & Paket</option>
+                    <option value="support">Bantuan Teknis</option>
+                    <option value="partnership">
+                      Kerja Sama / Partnership
+                    </option>
+                    <option value="lainnya">Lainnya</option>
+                  </select>
+                  <span class="contact-form__error" data-error-for="cf-topic"
+                    >Pilih salah satu topik.</span
+                  >
+                </div>
+              </div>
+
+              <div class="contact-form__field">
+                <label for="cf-message" class="contact-form__label"
+                  >Pesan</label
+                >
+                <textarea
+                  id="cf-message"
+                  name="message"
+                  class="contact-form__input contact-form__textarea"
+                  rows="5"
+                  placeholder="Tulis pertanyaan atau kebutuhan bisnismu di sini..."
+                  required
+                ></textarea>
+                <span class="contact-form__error" data-error-for="cf-message"
+                  >Pesan minimal 10 karakter.</span
+                >
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn--primary btn--lg contact-form__submit"
+              >
+                Kirim Pesan
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12,5 19,12 12,19" />
+                </svg>
+              </button>
+
+              <div
+                class="contact-form__success"
+                id="contact-form-success"
+                role="status"
+                aria-live="polite"
+                hidden
+              >
+                <span class="contact-form__success-icon">✓</span>
+                <div>
+                  <strong>Pesan siap dikirim!</strong>
+                  <p>
+                    (Simulasi) Terima kasih, tim kami akan segera menghubungimu.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- INFO KONTAK -->
+          <div class="contact-info slide-in-right">
+            <div class="contact-info__card scroll-reveal" data-stagger="1">
+              <div class="contact-info__icon">📧</div>
+              <div>
+                <div class="contact-info__label">Email</div>
+                <a
+                  href="mailto:halo@poskoinsight.com"
+                  class="contact-info__value"
+                  >halo@poskoinsight.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-info__card scroll-reveal" data-stagger="2">
+              <div class="contact-info__icon">💬</div>
+              <div>
+                <div class="contact-info__label">WhatsApp</div>
+                <a href="#" class="contact-info__value">+62 812-3456-7890</a>
+              </div>
+            </div>
+            <div class="contact-info__card scroll-reveal" data-stagger="3">
+              <div class="contact-info__icon">📍</div>
+              <div>
+                <div class="contact-info__label">Alamat</div>
+                <span class="contact-info__value">Jakarta, Indonesia</span>
+              </div>
+            </div>
+            <div class="contact-info__card scroll-reveal" data-stagger="4">
+              <div class="contact-info__icon">🕒</div>
+              <div>
+                <div class="contact-info__label">Jam Operasional</div>
+                <span class="contact-info__value"
+                  >Senin–Jumat, 09.00–17.00 WIB</span
+                >
+              </div>
+            </div>
+
+            <div class="contact-info__social scroll-reveal" data-stagger="5">
+              <span class="contact-info__social-label">Ikuti Kami</span>
+              <div class="contact-info__social-links">
+                <a
+                  href="https://www.instagram.com/dendyy.y/"
+                  class="contact-info__social-btn"
+                  aria-label="Instagram"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle cx="17.2" cy="6.8" r="1"></circle>
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  class="contact-info__social-btn"
+                  aria-label="TikTok"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M16.5 3c.3 1.9 1.5 3.3 3.5 3.6v2.7c-1.3.1-2.5-.3-3.5-1v6.4c0 3-2.4 5.3-5.3 5.3S5.9 17.7 5.9 14.7c0-2.9 2.3-5.2 5.1-5.3v2.8c-1.3.1-2.3 1.2-2.3 2.5 0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5V3h2.8z"
+                    ></path>
+                  </svg>
+                </a>
+                <a
+                  href="#"
+                  class="contact-info__social-btn"
+                  aria-label="LinkedIn"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3.5a1.96 1.96 0 100 3.92 1.96 1.96 0 000-3.92zM20.44 20h-3.37v-5.8c0-1.38-.03-3.16-1.93-3.16-1.93 0-2.22 1.5-2.22 3.06V20H9.56V8.5h3.24v1.57h.05c.45-.86 1.56-1.77 3.21-1.77 3.43 0 4.06 2.26 4.06 5.2V20z"
+                    ></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section class="contact-faq overflow-guard" aria-label="Pertanyaan umum">
+        <div class="contact-faq__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">FAQ</span>
+            <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+            <p class="section-subtitle">
+              Belum ketemu jawaban yang kamu cari? Kirim pesan lewat form di
+              atas, kami bantu jawab langsung.
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Apakah PoskoInsight punya versi gratis?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Ya! Kamu bisa coba semua 6 modul PoskoInsight gratis selama 7
+                  hari tanpa perlu kartu kredit. Setelah masa trial habis, paket
+                  berlanjut ke harga Rp350.000/bulan.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span
+                  >Berapa lama waktu respon setelah saya mengirim pesan?</span
+                >
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Tim kami biasanya membalas dalam 1x24 jam kerja (Senin–Jumat,
+                  09.00–17.00 WIB). Untuk respon lebih cepat, kamu bisa hubungi
+                  kami langsung lewat WhatsApp.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Apakah data bisnis saya aman di PoskoInsight?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Sangat aman. Kami menerapkan standar keamanan enterprise
+                  dengan komitmen uptime 99,9%, dan data kamu tidak pernah
+                  dibagikan ke pihak ketiga tanpa izin.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span
+                  >Bisakah saya upgrade atau downgrade paket kapan saja?</span
+                >
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Bisa. Kamu bebas mengubah paket langgananmu kapan saja melalui
+                  halaman Pengaturan & Billing di dashboard, tanpa biaya
+                  tambahan atau penalti.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span
+                  >Apakah PoskoInsight menyediakan pelatihan atau
+                  onboarding?</span
+                >
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Tentu. Setiap pengguna baru mendapatkan sesi onboarding
+                  singkat dan panduan penggunaan agar timmu bisa langsung
+                  produktif sejak hari pertama.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA BANNER ===================== -->
+      <section class="cta-banner overflow-guard" aria-label="Call to action">
+        <div class="cta-banner__inner fade-up scroll-reveal">
+          <h2 class="cta-banner__title">Siap Kelola Bisnis Lebih Cerdas?</h2>
+          <p class="cta-banner__subtitle">
+            Bergabung dengan 500+ UMKM yang sudah merasakan manfaat
+            PoskoInsight. Mulai gratis hari ini.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="#" class="btn btn--primary btn--lg"
+              >Mulai Free Trial 7 Hari</a
+            >
+            <a href="about.html" class="btn btn--outline btn--lg"
+              >Tentang Kami</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div>
+            <a href="index.html" class="footer__brand-logo">
+              <img
+                src="assets/logo/logo.png"
+                alt=""
+                width="28"
+                height="28"
+                aria-hidden="true"
+              />
+              <span class="footer__brand-name">PoskoInsight</span>
+            </a>
+            <p class="footer__brand-desc">
+              Platform dashboard penjualan dan inventaris yang dirancang khusus
+              untuk UMKM Indonesia. Kelola bisnis lebih cerdas setiap hari.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Produk</h3>
+            <ul class="footer__links">
+              <li><a href="features.html" class="footer__link">Fitur</a></li>
+              <li><a href="pricing.html" class="footer__link">Pricing</a></li>
+              <li><a href="#" class="footer__link">Changelog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Perusahaan</h3>
+            <ul class="footer__links">
+              <li>
+                <a href="about.html" class="footer__link">Tentang Kami</a>
+              </li>
+              <li><a href="blog.html" class="footer__link">Blog</a></li>
+              <li><a href="contact.html" class="footer__link">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Legal</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Privacy Policy</a></li>
+              <li><a href="#" class="footer__link">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2025 PoskoInsight. Hak cipta dilindungi.</p>
+          <p class="footer__team">
+            Dibuat dengan ❤️ oleh Tim Kelompok PoskoInsight
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scroll-reveal.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>

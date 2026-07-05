@@ -1,0 +1,209 @@
+/* ============================================================
+   animations.css — PoskoInsight
+   Keyframes + animation trigger classes (via Intersection Observer)
+   ============================================================ */
+
+/* ============================================================
+   BASE: semua elemen animasi mulai hidden
+   JS akan tambah class .is-visible saat masuk viewport
+   ============================================================ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 350ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 350ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered delay untuk kartu/grid — set via JS atau inline style */
+.fade-up[data-delay="100"] {
+  transition-delay: 60ms;
+}
+.fade-up[data-delay="200"] {
+  transition-delay: 120ms;
+}
+.fade-up[data-delay="300"] {
+  transition-delay: 180ms;
+}
+.fade-up[data-delay="400"] {
+  transition-delay: 240ms;
+}
+.fade-up[data-delay="500"] {
+  transition-delay: 300ms;
+}
+.fade-up[data-delay="600"] {
+  transition-delay: 360ms;
+}
+
+/* Slide dari kiri */
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition:
+    opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slide-in-left.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Slide dari kanan */
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(60px);
+  transition:
+    opacity 700ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.slide-in-right.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Scale up — untuk pricing cards dll */
+.scale-up {
+  opacity: 0;
+  transform: scale(0.92);
+  transition:
+    opacity 500ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scale-up.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ============================================================
+   HERO — animasi saat halaman load (bukan Intersection Observer)
+   Trigger langsung tanpa scroll
+   ============================================================ */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animate {
+  opacity: 0;
+  animation: heroFadeUp 700ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-animate--delay-1 {
+  animation-delay: 100ms;
+}
+.hero-animate--delay-2 {
+  animation-delay: 250ms;
+}
+.hero-animate--delay-3 {
+  animation-delay: 400ms;
+}
+.hero-animate--delay-4 {
+  animation-delay: 550ms;
+}
+
+/* ============================================================
+   FLOATING CARDS — hero section dashboard cards
+   ============================================================ */
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes floatYDelayed {
+  0%,
+  100% {
+    transform: translateY(-5px);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+@keyframes floatYSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+.float-card {
+  animation: floatY 3.5s ease-in-out infinite;
+}
+
+.float-card--delayed {
+  animation: floatYDelayed 4s ease-in-out infinite;
+  animation-delay: 0.8s;
+}
+
+.float-card--slow {
+  animation: floatYSlow 5s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+/* ============================================================
+   COUNTER — angka statistik (dipakai js/counter.js)
+   ============================================================ */
+@keyframes countPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.counter-done {
+  animation: countPulse 300ms ease-out;
+}
+
+/* ============================================================
+   REDUCED MOTION — aksesibilitas
+   Matikan semua animasi untuk pengguna yang minta
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .slide-in-left,
+  .slide-in-right,
+  .scale-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-animate {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .float-card,
+  .float-card--delayed,
+  .float-card--slow {
+    animation: none;
+  }
+}

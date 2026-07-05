@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Harga PoskoInsight — Satu paket lengkap dengan 6 modul untuk UMKM Indonesia. Coba gratis 7 hari, tanpa kartu kredit."
+    />
+    <title>Pricing — PoskoInsight</title>
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+    <link rel="stylesheet" href="css/pages/pricing.css" />
+    <link rel="stylesheet" href="css/scroll-reveal.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="navbar__inner">
+        <a
+          href="index.html"
+          class="navbar__logo"
+          aria-label="PoskoInsight - Halaman utama"
+        >
+          <img
+            src="assets/logo/logo.png"
+            alt=""
+            class="navbar__logo-img"
+            width="36"
+            height="36"
+            aria-hidden="true"
+          />
+          <span class="navbar__logo-text">PoskoInsight</span>
+        </a>
+        <ul class="navbar__menu" role="list">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="product.html" class="navbar__link">Produk</a></li>
+          <li>
+            <a
+              href="pricing.html"
+              class="navbar__link active"
+              aria-current="page"
+              >Pricing</a
+            >
+          </li>
+          <li><a href="about.html" class="navbar__link">Tentang</a></li>
+          <li><a href="contact.html" class="navbar__link">Kontak</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="#" class="btn btn--primary btn--sm navbar__cta"
+            >Coba Gratis</a
+          >
+          <button
+            class="navbar__hamburger"
+            id="hamburger-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU DRAWER -->
+    <div
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu navigasi mobile"
+    >
+      <div class="mobile-menu__overlay" id="mobile-menu-overlay"></div>
+      <div class="mobile-menu__drawer">
+        <div class="mobile-menu__header">
+          <a href="index.html" class="mobile-menu__logo">
+            <img
+              src="assets/logo/logo.png"
+              alt=""
+              class="mobile-menu__logo-img"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            />
+            <span class="mobile-menu__logo-text">PoskoInsight</span>
+          </a>
+          <button
+            class="mobile-menu__close"
+            id="mobile-menu-close"
+            aria-label="Tutup menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-menu__nav" role="list">
+          <li>
+            <a href="index.html" class="mobile-menu__nav-link">Beranda</a>
+          </li>
+          <li>
+            <a href="product.html" class="mobile-menu__nav-link">Produk</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="mobile-menu__nav-link active"
+              >Pricing</a
+            >
+          </li>
+          <li>
+            <a href="about.html" class="mobile-menu__nav-link">Tentang</a>
+          </li>
+          <li>
+            <a href="contact.html" class="mobile-menu__nav-link">Kontak</a>
+          </li>
+        </ul>
+        <div class="mobile-menu__cta">
+          <a href="#" class="btn btn--primary btn--full">Coba Gratis 7 Hari</a>
+          <a href="contact.html" class="btn btn--outline btn--full"
+            >Hubungi Kami</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ===================== HERO ===================== -->
+      <section
+        class="pricing-hero overflow-guard"
+        aria-label="Harga PoskoInsight"
+      >
+        <div class="pricing-hero__bg-grid" aria-hidden="true"></div>
+        <div class="pricing-hero__inner">
+          <div class="pricing-hero__eyebrow fade-up">
+            <span class="pricing-hero__eyebrow-line"></span>
+            <span class="pricing-hero__eyebrow-text"
+              >Pricing · PoskoInsight</span
+            >
+          </div>
+          <h1 class="pricing-hero__title fade-up" data-delay="100">
+            Satu paket,<br />
+            <span class="pricing-hero__title-accent">semua fitur.</span>
+          </h1>
+          <p
+            class="pricing-hero__subtitle fade-up scroll-reveal"
+            data-delay="200"
+          >
+            Tidak ada fitur yang dikunci di balik paket mahal. Semua 500+ UMKM
+            kami pakai modul yang sama — kamu tinggal pilih siklus tagihan yang
+            paling cocok.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== PRICING CARD ===================== -->
+      <section
+        class="pricing-main overflow-guard"
+        aria-label="Detail paket harga"
+      >
+        <div class="pricing-main__inner">
+          <!-- Toggle Bulanan / Tahunan -->
+          <div class="billing-toggle fade-up" role="group" aria-label="Pilih siklus tagihan">
+            <span class="billing-toggle__label" data-toggle-label="monthly"
+              >Bulanan</span
+            >
+            <button
+              class="billing-toggle__switch"
+              id="billing-toggle-switch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Ganti ke tagihan tahunan"
+            >
+              <span class="billing-toggle__knob"></span>
+            </button>
+            <span class="billing-toggle__label" data-toggle-label="yearly"
+              >Tahunan
+              <span class="billing-toggle__badge">Hemat 20%</span>
+            </span>
+          </div>
+
+          <!-- Pricing Card -->
+          <div class="pricing-card fade-up" data-delay="100">
+            <div class="pricing-card__glow" aria-hidden="true"></div>
+
+            <div class="pricing-card__header">
+              <span class="pricing-card__tag">Paket Lengkap</span>
+              <h2 class="pricing-card__name">PoskoInsight Pro</h2>
+              <p class="pricing-card__desc">
+                Semua modul, semua fitur, tanpa batasan pengguna.
+              </p>
+            </div>
+
+            <div class="pricing-card__price">
+              <span class="pricing-card__currency">Rp</span>
+              <span class="pricing-card__amount" id="pricing-amount"
+                >350.000</span
+              >
+              <span class="pricing-card__period" id="pricing-period"
+                >/ bulan</span
+              >
+            </div>
+            <p
+              class="pricing-card__billed-note"
+              id="pricing-billed-note"
+              hidden
+            >
+              Ditagih Rp3.360.000 / tahun
+            </p>
+
+            <a href="#" class="btn btn--primary btn--lg pricing-card__cta"
+              >Mulai Free Trial 7 Hari</a
+            >
+            <p class="pricing-card__hint">
+              Tanpa kartu kredit · Batalkan kapan saja
+            </p>
+
+            <ul class="pricing-card__features">
+              <li>
+                <span class="pricing-card__check">✓</span> Overview, Sales
+                &amp; Inventory Dashboard
+              </li>
+              <li>
+                <span class="pricing-card__check">✓</span> Manajemen Produk
+                &amp; Transaksi tanpa batas
+              </li>
+              <li>
+                <span class="pricing-card__check">✓</span> Export data ke CSV
+                kapan saja
+              </li>
+              <li>
+                <span class="pricing-card__check">✓</span> Alert stok menipis
+                &amp; habis otomatis
+              </li>
+              <li>
+                <span class="pricing-card__check">✓</span> Pengguna tim tanpa
+                batas
+              </li>
+              <li>
+                <span class="pricing-card__check">✓</span> Dukungan pelanggan
+                via WhatsApp &amp; email
+              </li>
+              <li>
+                <span class="pricing-card__check">✓</span> Uptime 99,9%
+                terjamin
+              </li>
+            </ul>
+          </div>
+
+          <p class="pricing-note fade-up">
+            Butuh paket khusus untuk tim besar atau kebutuhan enterprise?
+            <a href="contact.html">Hubungi kami</a> — paket Basic/Pro/Enterprise
+            akan segera hadir.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== TRUST BADGES ===================== -->
+      <section
+        class="trust-section overflow-guard"
+        aria-label="Kepercayaan pengguna"
+      >
+        <div class="trust-section__inner">
+          <div class="trust-badge fade-up" data-delay="0">
+            <span class="trust-badge__icon">🏪</span>
+            <span class="trust-badge__value">500+</span>
+            <span class="trust-badge__label">UMKM Aktif</span>
+          </div>
+          <div class="trust-badge fade-up" data-delay="100">
+            <span class="trust-badge__icon">⚡</span>
+            <span class="trust-badge__value">99.9%</span>
+            <span class="trust-badge__label">Uptime Terjamin</span>
+          </div>
+          <div class="trust-badge fade-up" data-delay="200">
+            <span class="trust-badge__icon">🔒</span>
+            <span class="trust-badge__value">Aman</span>
+            <span class="trust-badge__label">Enkripsi Data Penuh</span>
+          </div>
+          <div class="trust-badge fade-up" data-delay="300">
+            <span class="trust-badge__icon">💬</span>
+            <span class="trust-badge__value">1x24 Jam</span>
+            <span class="trust-badge__label">Respon Dukungan</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TESTIMONIAL ===================== -->
+      <section class="testimonial-section" aria-label="Testimoni pengguna">
+        <div class="testimonial-section__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Testimoni</span>
+            <h2 class="section-title">Sepadan dengan Harganya</h2>
+          </div>
+
+          <div class="testimonial-carousel" id="testimonial-carousel">
+            <div class="testimonial-track" id="testimonial-track">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <p class="testimonial-card__quote">
+                    Awalnya ragu karena biasanya software bisnis itu mahal.
+                    Ternyata Rp350rb/bulan sudah dapat semua modul — worth it
+                    banget dibanding hasil yang saya dapat.
+                  </p>
+                  <div class="testimonial-card__author">
+                    <div class="testimonial-card__avatar" aria-hidden="true">
+                      A
+                    </div>
+                    <div>
+                      <div class="testimonial-card__name">Andi Wijaya</div>
+                      <div class="testimonial-card__role">
+                        Pemilik Toko Bangunan, Tangerang
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <p class="testimonial-card__quote">
+                    Saya pilih paket tahunan karena lebih hemat, dan ternyata
+                    memang tidak ada fitur yang dibatasi. Semua modul langsung
+                    bisa dipakai dari hari pertama.
+                  </p>
+                  <div class="testimonial-card__author">
+                    <div class="testimonial-card__avatar" aria-hidden="true">
+                      L
+                    </div>
+                    <div>
+                      <div class="testimonial-card__name">Lestari Putri</div>
+                      <div class="testimonial-card__role">
+                        Owner Laundry Kiloan, Bogor
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <p class="testimonial-card__quote">
+                    Tidak ada biaya tersembunyi, tidak ada batasan pengguna.
+                    Untuk skala UMKM seperti saya, ini harga yang sangat masuk
+                    akal untuk fitur selengkap ini.
+                  </p>
+                  <div class="testimonial-card__author">
+                    <div class="testimonial-card__avatar" aria-hidden="true">
+                      H
+                    </div>
+                    <div>
+                      <div class="testimonial-card__name">Hendra Gunawan</div>
+                      <div class="testimonial-card__role">
+                        Distributor Sembako, Bekasi
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="testimonial-nav"
+              role="group"
+              aria-label="Navigasi testimoni"
+            >
+              <button
+                class="testimonial-arrow"
+                id="testimonial-prev"
+                aria-label="Testimoni sebelumnya"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+              </button>
+              <div
+                class="testimonial-dots"
+                id="testimonial-dots"
+                role="list"
+              ></div>
+              <button
+                class="testimonial-arrow"
+                id="testimonial-next"
+                aria-label="Testimoni berikutnya"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ BILLING ===================== -->
+      <section
+        class="pricing-faq overflow-guard"
+        aria-label="Pertanyaan seputar billing"
+      >
+        <div class="pricing-faq__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">FAQ Billing</span>
+            <h2 class="section-title">Pertanyaan Seputar Pembayaran</h2>
+            <p class="section-subtitle">
+              Masih ada pertanyaan soal tagihan atau pembayaran?
+              <a href="contact.html">Hubungi tim kami</a>.
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Metode pembayaran apa saja yang didukung?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Kami menerima pembayaran lewat transfer bank, kartu
+                  debit/kredit, dan e-wallet populer di Indonesia (QRIS, GoPay,
+                  OVO, DANA).
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Apakah ada biaya tersembunyi selain harga langganan?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Tidak ada. Harga yang tertera sudah termasuk semua modul dan
+                  fitur, tanpa biaya setup, biaya tambahan pengguna, atau biaya
+                  tersembunyi lainnya.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Bagaimana cara kerja diskon paket tahunan?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Dengan memilih paket tahunan, kamu dapat diskon 20%
+                  dibanding membayar bulanan — ditagih sekali di awal untuk 12
+                  bulan penggunaan penuh.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Apa yang terjadi setelah masa free trial berakhir?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Setelah 7 hari trial, akunmu otomatis lanjut ke paket
+                  berbayar sesuai siklus yang kamu pilih. Kamu akan diingatkan
+                  lewat email sebelum trial berakhir, dan bisa membatalkan
+                  kapan saja tanpa penalti.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item fade-up" data-faq-item>
+              <button
+                class="faq-item__question"
+                aria-expanded="false"
+                data-faq-trigger
+              >
+                <span>Bisakah saya minta invoice/faktur untuk pembukuan?</span>
+                <span class="faq-item__icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-item__answer" data-faq-answer>
+                <p>
+                  Bisa. Setiap pembayaran otomatis menghasilkan invoice yang
+                  bisa kamu unduh langsung dari halaman Pengaturan & Billing di
+                  dashboard.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA BANNER ===================== -->
+      <section class="cta-banner overflow-guard" aria-label="Call to action">
+        <div class="cta-banner__inner fade-up scroll-reveal">
+          <h2 class="cta-banner__title">Siap Kelola Bisnis Lebih Cerdas?</h2>
+          <p class="cta-banner__subtitle">
+            Bergabung dengan 500+ UMKM yang sudah merasakan manfaat
+            PoskoInsight. Mulai gratis hari ini.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="#" class="btn btn--primary btn--lg"
+              >Mulai Free Trial 7 Hari</a
+            >
+            <a href="contact.html" class="btn btn--outline btn--lg"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div>
+            <a href="index.html" class="footer__brand-logo">
+              <img
+                src="assets/logo/logo.png"
+                alt=""
+                width="28"
+                height="28"
+                aria-hidden="true"
+              />
+              <span class="footer__brand-name">PoskoInsight</span>
+            </a>
+            <p class="footer__brand-desc">
+              Platform dashboard penjualan dan inventaris yang dirancang khusus
+              untuk UMKM Indonesia. Kelola bisnis lebih cerdas setiap hari.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Produk</h3>
+            <ul class="footer__links">
+              <li><a href="features.html" class="footer__link">Fitur</a></li>
+              <li><a href="pricing.html" class="footer__link">Pricing</a></li>
+              <li><a href="#" class="footer__link">Changelog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Perusahaan</h3>
+            <ul class="footer__links">
+              <li>
+                <a href="about.html" class="footer__link">Tentang Kami</a>
+              </li>
+              <li><a href="blog.html" class="footer__link">Blog</a></li>
+              <li><a href="contact.html" class="footer__link">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Legal</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Privacy Policy</a></li>
+              <li><a href="#" class="footer__link">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2025 PoskoInsight. Hak cipta dilindungi.</p>
+          <p class="footer__team">
+            Dibuat dengan ❤️ oleh Tim Kelompok PoskoInsight
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scroll-reveal.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/pricing.js"></script>
+  </body>
+</html>

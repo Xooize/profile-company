@@ -1,0 +1,54 @@
+/* ==================== SCROLL REVEAL ANIMATION ==================== */
+
+/* Base state: abu-abu, opacity rendah */
+.scroll-reveal {
+  opacity: 0.35;
+  transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: opacity;
+}
+
+/* State ketika element masuk viewport */
+.scroll-reveal.revealed {
+  opacity: 1;
+}
+
+/* Untuk text yang lebih dramatic (bisa opsional) */
+.scroll-reveal--text {
+  color: rgba(255, 255, 255, 0.35);
+  transition: color 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal--text.revealed {
+  color: rgba(255, 255, 255, 1);
+}
+
+/* Untuk section headlines */
+.scroll-reveal--headline {
+  opacity: 0.4;
+  transform: translateY(8px);
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal--headline.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Untuk card elements */
+.scroll-reveal--card {
+  opacity: 0.25;
+  transition: opacity 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.scroll-reveal--card.revealed {
+  opacity: 1;
+}
+
+/* Stagger effect untuk multiple elements */
+.scroll-reveal[data-stagger="1"] { transition-delay: 0.05s; }
+.scroll-reveal[data-stagger="2"] { transition-delay: 0.1s; }
+.scroll-reveal[data-stagger="3"] { transition-delay: 0.15s; }
+.scroll-reveal[data-stagger="4"] { transition-delay: 0.2s; }
+.scroll-reveal[data-stagger="5"] { transition-delay: 0.25s; }
+.scroll-reveal[data-stagger="6"] { transition-delay: 0.3s; }

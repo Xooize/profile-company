@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tentang PoskoInsight — Tim dan visi di balik platform manajemen bisnis UMKM Indonesia terpercaya."
+    />
+    <title>Tentang Kami — PoskoInsight</title>
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+    <link rel="stylesheet" href="css/pages/about.css" />
+    <link rel="stylesheet" href="css/scroll-reveal.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="navbar__inner">
+        <a
+          href="index.html"
+          class="navbar__logo"
+          aria-label="PoskoInsight - Halaman utama"
+        >
+          <img
+            src="assets/logo/logo.png"
+            alt=""
+            class="navbar__logo-img"
+            width="36"
+            height="36"
+            aria-hidden="true"
+          />
+          <span class="navbar__logo-text">PoskoInsight</span>
+        </a>
+        <ul class="navbar__menu" role="list">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li><a href="product.html" class="navbar__link">Produk</a></li>
+          <li><a href="pricing.html" class="navbar__link">Pricing</a></li>
+          <li>
+            <a href="about.html" class="navbar__link active" aria-current="page"
+              >Tentang</a
+            >
+          </li>
+          <li><a href="contact.html" class="navbar__link">Kontak</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="#" class="btn btn--primary btn--sm navbar__cta"
+            >Coba Gratis</a
+          >
+          <button
+            class="navbar__hamburger"
+            id="hamburger-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU DRAWER -->
+    <div
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu navigasi mobile"
+    >
+      <div class="mobile-menu__overlay" id="mobile-menu-overlay"></div>
+      <div class="mobile-menu__drawer">
+        <div class="mobile-menu__header">
+          <a href="index.html" class="mobile-menu__logo">
+            <img
+              src="assets/logo/logo.png"
+              alt=""
+              class="mobile-menu__logo-img"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            />
+            <span class="mobile-menu__logo-text">PoskoInsight</span>
+          </a>
+          <button
+            class="mobile-menu__close"
+            id="mobile-menu-close"
+            aria-label="Tutup menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-menu__nav" role="list">
+          <li>
+            <a href="index.html" class="mobile-menu__nav-link">Beranda</a>
+          </li>
+          <li>
+            <a href="product.html" class="mobile-menu__nav-link">Produk</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="mobile-menu__nav-link">Pricing</a>
+          </li>
+          <li>
+            <a href="about.html" class="mobile-menu__nav-link active"
+              >Tentang</a
+            >
+          </li>
+          <li>
+            <a href="contact.html" class="mobile-menu__nav-link">Kontak</a>
+          </li>
+        </ul>
+        <div class="mobile-menu__cta">
+          <a href="#" class="btn btn--primary btn--full">Coba Gratis 7 Hari</a>
+          <a href="contact.html" class="btn btn--outline btn--full"
+            >Hubungi Kami</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ===================== HERO ===================== -->
+      <section
+        class="about-hero overflow-guard"
+        aria-label="Tentang PoskoInsight"
+      >
+        <div class="about-hero__bg-grid" aria-hidden="true"></div>
+        <div class="about-hero__inner">
+          <div class="about-hero__eyebrow fade-up">
+            <span class="about-hero__eyebrow-line"></span>
+            <span class="about-hero__eyebrow-text"
+              >Tentang Kami · PoskoInsight</span
+            >
+          </div>
+          <h1 class="about-hero__title fade-up" data-delay="100">
+            Tim yang membangun<br />
+            <span class="about-hero__title-accent">masa depan UMKM.</span>
+          </h1>
+          <p
+            class="about-hero__subtitle fade-up scroll-reveal"
+            data-delay="200"
+          >
+            Kami adalah sekumpulan orang yang percaya bahwa teknologi seharusnya
+            memberdayakan — bukan memperumit — kehidupan pelaku usaha kecil
+            Indonesia.
+          </p>
+        </div>
+        <div class="about-hero__scroll" aria-hidden="true">
+          <div class="about-hero__scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ===================== FOUNDERS / STORY ===================== -->
+      <section
+        class="founders-section overflow-guard"
+        aria-label="Kisah pendiri PoskoInsight"
+      >
+        <div class="founders-section__inner">
+          <div class="founders-section__content fade-up">
+            <div class="founders-section__tag">Kisah Kami</div>
+            <h2 class="founders-section__title">
+              Lahir dari<br />masalah nyata
+            </h2>
+            <div class="founders-section__body scroll-reveal">
+              <p>
+                PoskoInsight lahir pada 2025 dari satu pertanyaan sederhana:
+                <em
+                  >kenapa UMKM Indonesia masih mencatat stok dengan buku
+                  tulis?</em
+                >
+                Kami, sekelompok mahasiswa yang melihat langsung bagaimana
+                pemilik warung, toko sembako, dan online shop berjuang mengelola
+                bisnisnya secara manual — memutuskan untuk membuat solusinya
+                sendiri.
+              </p>
+              <p>
+                Berawal dari proyek kuliah, PoskoInsight berkembang menjadi
+                platform SaaS yang kini digunakan oleh 500+ UMKM aktif di
+                JABODETABEK. Kami percaya bahwa setiap pelaku usaha kecil berhak
+                mendapatkan tools yang sama canggihnya dengan perusahaan besar —
+                dengan harga yang masuk akal.
+              </p>
+            </div>
+          </div>
+          <div class="founders-section__stats slide-in-right">
+            <div class="founder-stat scroll-reveal" data-stagger="1">
+              <span class="founder-stat__number">2025</span>
+              <span class="founder-stat__label">Tahun Berdiri</span>
+            </div>
+            <div class="founder-stat scroll-reveal" data-stagger="2">
+              <span class="founder-stat__number">500<span>+</span></span>
+              <span class="founder-stat__label">UMKM Aktif</span>
+            </div>
+            <div class="founder-stat scroll-reveal" data-stagger="3">
+              <span class="founder-stat__number">6</span>
+              <span class="founder-stat__label">Modul Platform</span>
+            </div>
+            <div class="founder-stat scroll-reveal" data-stagger="4">
+              <span class="founder-stat__number">99.9<span>%</span></span>
+              <span class="founder-stat__label">Uptime Terjamin</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== MISSION STATEMENT (Sticky Scroll Word Reveal) ===================== -->
+      <section
+        class="mission-section"
+        id="mission-section"
+        aria-label="Misi PoskoInsight"
+      >
+        <div class="mission-section__sticky">
+          <div class="mission-section__inner">
+            <p class="mission-section__text">
+              <span class="mw mw--bright">Teknologi</span>
+              <span class="mw mw--bright"> yang</span>
+              <span class="mw mw--bright"> sederhana</span>
+              <span class="mw"> adalah</span>
+              <span class="mw"> prinsip</span>
+              <span class="mw"> utama</span>
+              <span class="mw"> kami</span>
+              <span class="mw"> —</span>
+              <span class="mw"> kami</span>
+              <span class="mw"> memastikan</span>
+              <span class="mw"> setiap</span>
+              <span class="mw mw--bright"> UMKM</span>
+              <span class="mw mw--bright"> Indonesia</span>
+              <span class="mw"> bisa</span>
+              <span class="mw"> mengelola</span>
+              <span class="mw"> bisnisnya</span>
+              <span class="mw"> dengan</span>
+              <span class="mw mw--bright"> percaya</span>
+              <span class="mw mw--bright"> diri</span><span class="mw">.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== VALUES ===================== -->
+      <section
+        class="about-values overflow-guard"
+        aria-label="Nilai-nilai PoskoInsight"
+      >
+        <div class="about-values__inner">
+          <div class="about-values__header fade-up">
+            <span class="section-label">DNA Kami</span>
+            <h2 class="section-title" style="color: #ffffff">
+              Prinsip yang Tidak Pernah Berubah
+            </h2>
+            <p
+              class="section-subtitle"
+              style="color: rgba(255, 255, 255, 0.55)"
+            >
+              Setiap keputusan produk, harga, dan layanan yang kami buat
+              berpijak pada tiga prinsip ini.
+            </p>
+          </div>
+          <div class="about-values__grid">
+            <div
+              class="about-value-card fade-up scroll-reveal"
+              data-delay="100"
+            >
+              <div class="about-value-card__number">01</div>
+              <div class="about-value-card__icon">🎯</div>
+              <h3 class="about-value-card__title">
+                Sederhana dulu, canggih kemudian
+              </h3>
+              <p class="about-value-card__desc">
+                Fitur paling canggih tidak berguna jika tidak bisa dipakai. Kami
+                merancang setiap alur agar bisa dipahami dalam hitungan menit —
+                oleh siapa pun, tanpa pelatihan.
+              </p>
+            </div>
+            <div
+              class="about-value-card fade-up scroll-reveal"
+              data-delay="200"
+            >
+              <div class="about-value-card__number">02</div>
+              <div class="about-value-card__icon">🤝</div>
+              <h3 class="about-value-card__title">
+                Data bisnis kamu, tanggung jawab kami
+              </h3>
+              <p class="about-value-card__desc">
+                Setiap transaksi dan catatan stok yang kamu percayakan kepada
+                kami, kami jaga dengan infrastruktur keamanan enterprise dan
+                komitmen uptime 99,9%.
+              </p>
+            </div>
+            <div
+              class="about-value-card fade-up scroll-reveal"
+              data-delay="300"
+            >
+              <div class="about-value-card__number">03</div>
+              <div class="about-value-card__icon">🇮🇩</div>
+              <h3 class="about-value-card__title">
+                Lokal bukan berarti terbatas
+              </h3>
+              <p class="about-value-card__desc">
+                Kami lahir di Indonesia, memahami konteks UMKM lokal dari dalam.
+                Fitur, bahasa, dan dukungan kami disesuaikan penuh — bukan
+                terjemahan produk luar negeri.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TEAM ===================== -->
+      <section
+        class="team-section overflow-guard"
+        aria-label="Tim PoskoInsight"
+      >
+        <div class="team-section__inner">
+          <div class="team-section__header fade-up">
+            <span class="section-label">Tim Kami</span>
+            <h2 class="section-title">Orang-orang di Balik Platform</h2>
+            <p class="section-subtitle">
+              Kami adalah tim kecil yang bergerak cepat, berkolaborasi erat, dan
+              bersemangat membangun tools terbaik untuk UMKM Indonesia. Geser
+              dan klik kartu untuk kenal lebih dekat.
+            </p>
+          </div>
+
+          <!-- Wrapper menyembunyikan overflow + memberi fade di tepi kiri/kanan -->
+          <div class="team-track-wrapper">
+            <div class="team-track" id="team-track">
+              <!-- Card 1: Erlangga -->
+              <div class="team-flip-card" data-flip-card>
+                <div class="team-flip-card__inner">
+                  <div class="team-flip-card__face team-flip-card__face--front">
+                    <div class="team-flip-card__photo">
+                      <img
+                        src="assets/team/erlangga.png"
+                        alt="Erlangga Arya Paradipta"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">
+                      Erlangga Arya Paradipta
+                    </div>
+                    <div class="team-flip-card__role">CEO / Founder</div>
+                  </div>
+                  <div class="team-flip-card__face team-flip-card__face--back">
+                    <div
+                      class="team-flip-card__photo team-flip-card__photo--color"
+                    >
+                      <img
+                        src="assets/team/erlangga.png"
+                        alt="Erlangga Arya Paradipta"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">
+                      Erlangga Arya Paradipta
+                    </div>
+                    <div class="team-flip-card__role">CEO / Founder</div>
+                    <p class="team-flip-card__desc">
+                      Menetapkan visi dan arah strategis PoskoInsight.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 2: Dendy -->
+              <div class="team-flip-card" data-flip-card>
+                <div class="team-flip-card__inner">
+                  <div class="team-flip-card__face team-flip-card__face--front">
+                    <div class="team-flip-card__photo">
+                      <img
+                        src="assets/team/dendy.png"
+                        alt="Dendy Sielvana"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Dendy Sielvana</div>
+                    <div class="team-flip-card__role">
+                      Lead Front-end Engineer / Co-Founder
+                    </div>
+                  </div>
+                  <div class="team-flip-card__face team-flip-card__face--back">
+                    <div
+                      class="team-flip-card__photo team-flip-card__photo--color"
+                    >
+                      <img
+                        src="assets/team/dendy.png"
+                        alt="Dendy Sielvana"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Dendy Sielvana</div>
+                    <div class="team-flip-card__role">
+                      Lead Front-end Engineer / Co-Founder
+                    </div>
+                    <p class="team-flip-card__desc">
+                      Memimpin pengembangan tampilan dan pengalaman pengguna.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 3: Mauriela -->
+              <div class="team-flip-card" data-flip-card>
+                <div class="team-flip-card__inner">
+                  <div class="team-flip-card__face team-flip-card__face--front">
+                    <div class="team-flip-card__photo">
+                      <img
+                        src="assets/team/mauriela.png"
+                        alt="Mauriela Dwiyanti"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Mauriela Dwiyanti</div>
+                    <div class="team-flip-card__role">
+                      Human Resource Manager
+                    </div>
+                  </div>
+                  <div class="team-flip-card__face team-flip-card__face--back">
+                    <div
+                      class="team-flip-card__photo team-flip-card__photo--color"
+                    >
+                      <img
+                        src="assets/team/mauriela.png"
+                        alt="Mauriela Dwiyanti"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Mauriela Dwiyanti</div>
+                    <div class="team-flip-card__role">
+                      Human Resource Manager
+                    </div>
+                    <p class="team-flip-card__desc">
+                      Mengelola talenta dan budaya kerja tim.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 4: Syaiful -->
+              <div class="team-flip-card" data-flip-card>
+                <div class="team-flip-card__inner">
+                  <div class="team-flip-card__face team-flip-card__face--front">
+                    <div class="team-flip-card__photo">
+                      <img
+                        src="assets/team/syaiful.png"
+                        alt="Syaiful Anwar"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Syaiful Anwar</div>
+                    <div class="team-flip-card__role">Marketing Manager</div>
+                  </div>
+                  <div class="team-flip-card__face team-flip-card__face--back">
+                    <div
+                      class="team-flip-card__photo team-flip-card__photo--color"
+                    >
+                      <img
+                        src="assets/team/syaiful.png"
+                        alt="Syaiful Anwar"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Syaiful Anwar</div>
+                    <div class="team-flip-card__role">Marketing Manager</div>
+                    <p class="team-flip-card__desc">
+                      Merancang strategi pemasaran dan akuisisi UMKM.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card 5: Dudu -->
+              <div class="team-flip-card" data-flip-card>
+                <div class="team-flip-card__inner">
+                  <div class="team-flip-card__face team-flip-card__face--front">
+                    <div class="team-flip-card__photo">
+                      <img
+                        src="assets/team/dudu.png"
+                        alt="Dudu M. Ramadan"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Dudu M. Ramadan</div>
+                    <div class="team-flip-card__role">Finance Manager</div>
+                  </div>
+                  <div class="team-flip-card__face team-flip-card__face--back">
+                    <div
+                      class="team-flip-card__photo team-flip-card__photo--color"
+                    >
+                      <img
+                        src="assets/team/dudu.png"
+                        alt="Dudu M. Ramadan"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Dudu M. Ramadan</div>
+                    <div class="team-flip-card__role">Finance Manager</div>
+                    <p class="team-flip-card__desc">
+                      Mengelola keuangan dan keberlanjutan bisnis.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <!-- Card 6: Ferdi -->
+              <div class="team-flip-card" data-flip-card>
+                <div class="team-flip-card__inner">
+                  <div class="team-flip-card__face team-flip-card__face--front">
+                    <div class="team-flip-card__photo">
+                      <img
+                        src="assets/team/ferdi.png"
+                        alt="Mad Ferdi"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Mad Ferdi</div>
+                    <div class="team-flip-card__role">Entertainer</div>
+                  </div>
+                  <div class="team-flip-card__face team-flip-card__face--back">
+                    <div
+                      class="team-flip-card__photo team-flip-card__photo--color"
+                    >
+                      <img
+                        src="assets/team/ferdi.png"
+                        alt="Mad Ferdi"
+                        draggable="false"
+                      />
+                    </div>
+                    <div class="team-flip-card__name">Mad Ferdi</div>
+                    <div class="team-flip-card__role">Entertainer</div>
+                    <p class="team-flip-card__desc">
+                      Menghibur kepada tim (KAYANYA).
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CULTURE ===================== -->
+      <section
+        class="culture-section overflow-guard"
+        aria-label="Budaya kerja PoskoInsight"
+      >
+        <div class="culture-section__inner">
+          <div class="culture-section__content fade-up">
+            <span class="section-label">Budaya Kerja</span>
+            <h2 class="culture-section__title">
+              Kami bergerak cepat.<br />Kami peduli pada detail.
+            </h2>
+            <p class="culture-section__desc">
+              Sebagai tim yang masih muda dan bergerak cepat, kami percaya pada
+              iterasi yang cepat, komunikasi yang jujur, dan rasa ingin tahu
+              yang tidak pernah padam. Tidak ada hierarki yang mempersulit —
+              semua orang punya suara dan berkontribusi nyata pada produk.
+            </p>
+            <a href="contact.html" class="btn btn--primary btn--lg"
+              >Bergabung Bersama Kami →</a
+            >
+          </div>
+          <div class="culture-section__pillars">
+            <div class="culture-pillar fade-up scroll-reveal" data-delay="100">
+              <span class="culture-pillar__icon">⚡</span>
+              <span class="culture-pillar__label">Bergerak Cepat</span>
+            </div>
+            <div class="culture-pillar fade-up scroll-reveal" data-delay="200">
+              <span class="culture-pillar__icon">🔍</span>
+              <span class="culture-pillar__label">Detail Matters</span>
+            </div>
+            <div class="culture-pillar fade-up scroll-reveal" data-delay="300">
+              <span class="culture-pillar__icon">💬</span>
+              <span class="culture-pillar__label">Komunikasi Terbuka</span>
+            </div>
+            <div class="culture-pillar fade-up scroll-reveal" data-delay="400">
+              <span class="culture-pillar__icon">🚀</span>
+              <span class="culture-pillar__label">Dampak Nyata</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA BANNER ===================== -->
+      <section class="cta-banner overflow-guard" aria-label="Call to action">
+        <div class="cta-banner__inner fade-up scroll-reveal">
+          <h2 class="cta-banner__title">Siap Kelola Bisnis Lebih Cerdas?</h2>
+          <p class="cta-banner__subtitle">
+            Bergabung dengan 500+ UMKM yang sudah merasakan manfaat
+            PoskoInsight. Mulai gratis hari ini.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="#" class="btn btn--primary btn--lg"
+              >Mulai Free Trial 7 Hari</a
+            >
+            <a href="contact.html" class="btn btn--outline btn--lg"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div>
+            <a href="index.html" class="footer__brand-logo">
+              <img
+                src="assets/logo/logo.png"
+                alt=""
+                width="28"
+                height="28"
+                aria-hidden="true"
+              />
+              <span class="footer__brand-name">PoskoInsight</span>
+            </a>
+            <p class="footer__brand-desc">
+              Platform dashboard penjualan dan inventaris yang dirancang khusus
+              untuk UMKM Indonesia. Kelola bisnis lebih cerdas setiap hari.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Produk</h3>
+            <ul class="footer__links">
+              <li><a href="features.html" class="footer__link">Fitur</a></li>
+              <li><a href="pricing.html" class="footer__link">Pricing</a></li>
+              <li><a href="#" class="footer__link">Changelog</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Perusahaan</h3>
+            <ul class="footer__links">
+              <li>
+                <a href="about.html" class="footer__link">Tentang Kami</a>
+              </li>
+              <li><a href="blog.html" class="footer__link">Blog</a></li>
+              <li><a href="contact.html" class="footer__link">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer__col-title">Legal</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Privacy Policy</a></li>
+              <li><a href="#" class="footer__link">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2025 PoskoInsight. Hak cipta dilindungi.</p>
+          <p class="footer__team">
+            Dibuat dengan ❤️ oleh Tim Kelompok PoskoInsight
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/scroll-reveal.js"></script>
+    <script src="js/team-scroll.js"></script>
+
+    <!-- ── Sticky Scroll Word Reveal ── -->
+    <script>
+      (function () {
+        "use strict";
+
+        var words = Array.prototype.slice.call(
+          document.querySelectorAll(".mw"),
+        );
+        var section = document.getElementById("mission-section");
+
+        if (!section || !words.length) return;
+
+        // Reduced motion: langsung reveal semua
+        // ⚠️ TEMP DEBUG BYPASS — hapus "false &&" ini sebelum production,
+        // dipasang karena environment testing punya prefers-reduced-motion: true
+        if (
+          false &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+          words.forEach(function (w) {
+            w.classList.add("revealed");
+          });
+          return;
+        }
+
+        var ticking = false;
+
+        function update() {
+          var rect = section.getBoundingClientRect();
+          var scrolled = -rect.top;
+          var scrollable = rect.height - window.innerHeight;
+
+          // Clamp progress 0–1
+          var progress =
+            scrollable > 0
+              ? Math.max(0, Math.min(1, scrolled / scrollable))
+              : 0;
+
+          // Jumlah kata yang harus revealed
+          var count = Math.round(progress * words.length);
+
+          words.forEach(function (w, i) {
+            if (i < count) {
+              w.classList.add("revealed");
+            } else {
+              w.classList.remove("revealed");
+            }
+          });
+
+          ticking = false;
+        }
+
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (!ticking) {
+              requestAnimationFrame(update);
+              ticking = true;
+            }
+          },
+          { passive: true },
+        );
+
+        // Jalankan sekali saat load
+        update();
+      })();
+    </script>
+  </body>
+</html>

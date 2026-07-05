@@ -1,0 +1,32 @@
+/* ==================== PARALLAX EFFECTS ==================== */
+
+/* Parallax slow - subtle background movement */
+.parallax--slow {
+  will-change: transform;
+}
+
+/* Parallax medium - moderate movement */
+.parallax--medium {
+  will-change: transform;
+}
+
+/* Parallax fast - slightly more aggressive */
+.parallax--fast {
+  will-change: transform;
+}
+
+/* Parallax cards - staggered subtle movement */
+.parallax-card {
+  will-change: transform;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .parallax--slow,
+  .parallax--medium,
+  .parallax--fast,
+  .parallax-card {
+    will-change: auto;
+    transform: none !important;
+  }
+}

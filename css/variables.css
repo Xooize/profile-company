@@ -1,0 +1,200 @@
+/* ============================================================
+   POSKOINSIGHT — CSS VARIABLES
+   Sumber kebenaran untuk semua warna, font, spacing, shadow
+   Ubah di sini → berlaku ke seluruh website
+   ============================================================ */
+
+:root {
+
+  /* ──────────────────────────────────────────
+     WARNA BRAND
+  ────────────────────────────────────────── */
+
+  /* Kuning — warna utama PoskoInsight */
+  --color-brand:          #F5A623;
+  --color-brand-dark:     #D4891A;   /* hover state tombol kuning */
+  --color-brand-darker:   #B8720F;   /* active / pressed */
+  --color-brand-light:    #FFF8ED;   /* background section kuning muda */
+  --color-brand-muted:    #FDECC8;   /* badge, highlight ringan */
+
+  /* Biru — warna sekunder (dari UI dashboard) */
+  --color-blue:           #3B5BDB;
+  --color-blue-dark:      #2F4AC0;
+  --color-blue-light:     #EEF2FF;
+  --color-blue-muted:     #C5D0FA;
+
+  /* ──────────────────────────────────────────
+     WARNA TEKS
+  ────────────────────────────────────────── */
+
+  --color-text-heading:   #111827;   /* judul utama */
+  --color-text-body:      #374151;   /* teks paragraf */
+  --color-text-muted:     #6B7280;   /* caption, placeholder, label sekunder */
+  --color-text-disabled:  #9CA3AF;
+  --color-text-inverse:   #FFFFFF;   /* teks di atas background gelap */
+  --color-text-brand:     #D4891A;   /* teks kuning (di atas background terang) */
+  --color-text-blue:      #3B5BDB;   /* teks biru (link, label aktif) */
+
+  /* ──────────────────────────────────────────
+     WARNA BACKGROUND
+  ────────────────────────────────────────── */
+
+  --color-bg-white:       #FFFFFF;
+  --color-bg-soft:        #F9FAFB;   /* section background abu sangat muda */
+  --color-bg-muted:       #F3F4F6;   /* card background netral */
+  --color-bg-dark:        #1E293B;   /* footer / section gelap */
+  --color-bg-darker:      #0F172A;   /* footer bottom bar */
+
+  /* ──────────────────────────────────────────
+     WARNA STATUS (sesuai badge di produk)
+  ────────────────────────────────────────── */
+
+  --color-success:        #059669;   /* Tersedia / Sehat / Selesai */
+  --color-success-light:  #D1FAE5;
+  --color-warning:        #D97706;   /* Menipis */
+  --color-warning-light:  #FEF3C7;
+  --color-danger:         #DC2626;   /* Habis / Kritis / Refund */
+  --color-danger-light:   #FEE2E2;
+  --color-info:           #0284C7;   /* Proses */
+  --color-info-light:     #E0F2FE;
+
+  /* ──────────────────────────────────────────
+     BORDER
+  ────────────────────────────────────────── */
+
+  --color-border:         #E5E7EB;   /* border default */
+  --color-border-strong:  #D1D5DB;   /* border form input */
+  --color-border-brand:   #F5A623;   /* border kuning aktif */
+
+  /* ──────────────────────────────────────────
+     TIPOGRAFI
+  ────────────────────────────────────────── */
+
+  --font-primary:   'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-mono:      'JetBrains Mono', 'Courier New', monospace;
+
+  /* Ukuran font */
+  --text-xs:    0.75rem;    /*  12px */
+  --text-sm:    0.875rem;   /*  14px */
+  --text-base:  1rem;       /*  16px */
+  --text-lg:    1.125rem;   /*  18px */
+  --text-xl:    1.25rem;    /*  20px */
+  --text-2xl:   1.5rem;     /*  24px */
+  --text-3xl:   1.875rem;   /*  30px */
+  --text-4xl:   2.25rem;    /*  36px */
+  --text-5xl:   3rem;       /*  48px */
+  --text-6xl:   3.75rem;    /*  60px */
+
+  /* Font weight */
+  --font-regular:    400;
+  --font-medium:     500;
+  --font-semibold:   600;
+  --font-bold:       700;
+  --font-extrabold:  800;
+
+  /* Line height */
+  --leading-tight:   1.25;
+  --leading-snug:    1.375;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose:   1.75;
+
+  /* Letter spacing */
+  --tracking-tight:  -0.02em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.02em;
+  --tracking-wider:   0.04em;
+  --tracking-widest:  0.08em;
+
+  /* ──────────────────────────────────────────
+     SPACING — skala konsisten
+  ────────────────────────────────────────── */
+
+  --space-1:    0.25rem;   /*  4px */
+  --space-2:    0.5rem;    /*  8px */
+  --space-3:    0.75rem;   /* 12px */
+  --space-4:    1rem;      /* 16px */
+  --space-5:    1.25rem;   /* 20px */
+  --space-6:    1.5rem;    /* 24px */
+  --space-8:    2rem;      /* 32px */
+  --space-10:   2.5rem;    /* 40px */
+  --space-12:   3rem;      /* 48px */
+  --space-16:   4rem;      /* 64px */
+  --space-20:   5rem;      /* 80px */
+  --space-24:   6rem;      /* 96px */
+  --space-32:   8rem;      /* 128px */
+
+  /* ──────────────────────────────────────────
+     BORDER RADIUS
+  ────────────────────────────────────────── */
+
+  --radius-sm:   0.375rem;   /*  6px */
+  --radius-md:   0.5rem;     /*  8px */
+  --radius-lg:   0.75rem;    /* 12px */
+  --radius-xl:   1rem;       /* 16px */
+  --radius-2xl:  1.5rem;     /* 24px */
+  --radius-full: 9999px;     /* pill / lingkaran */
+
+  /* ──────────────────────────────────────────
+     SHADOW
+  ────────────────────────────────────────── */
+
+  --shadow-xs:  0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm:  0 1px 3px 0 rgba(0, 0, 0, 0.08), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md:  0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg:  0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+  --shadow-xl:  0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+  --shadow-brand: 0 8px 24px rgba(245, 166, 35, 0.30);   /* glow kuning */
+  --shadow-blue:  0 8px 24px rgba(59, 91, 219, 0.20);    /* glow biru */
+
+  /* ──────────────────────────────────────────
+     LAYOUT
+  ────────────────────────────────────────── */
+
+  --container-max:   1280px;   /* max-width konten */
+  --container-pad:   1.5rem;   /* padding kiri-kanan di mobile */
+  --container-pad-lg: 2rem;    /* padding kiri-kanan di desktop */
+
+  --navbar-height:   72px;     /* tinggi navbar */
+
+  /* ──────────────────────────────────────────
+     TRANSITION & ANIMASI
+  ────────────────────────────────────────── */
+
+  --transition-fast:    150ms ease;
+  --transition-base:    250ms ease;
+  --transition-slow:    400ms ease;
+  --transition-slower:  600ms ease;
+
+  --ease-out-cubic:  cubic-bezier(0.33, 1, 0.68, 1);
+  --ease-in-out:     cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:     cubic-bezier(0.34, 1.56, 0.64, 1);  /* sedikit bounce */
+
+  /* Z-index layers */
+  --z-navbar:   200;   /* sama dengan z-sticky */
+  --z-base:     0;
+  --z-above:    10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+
+}
+
+/* ============================================================
+   DARK MODE — siap dipakai nanti (Fase 2)
+   Aktifkan dengan menambahkan class .dark ke <html>
+   ============================================================ */
+/*
+.dark {
+  --color-bg-white:      #0F172A;
+  --color-bg-soft:       #1E293B;
+  --color-bg-muted:      #334155;
+  --color-text-heading:  #F8FAFC;
+  --color-text-body:     #CBD5E1;
+  --color-text-muted:    #94A3B8;
+  --color-border:        #334155;
+  --color-border-strong: #475569;
+}
+*/

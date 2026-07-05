@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PoskoInsight — Platform dashboard penjualan dan inventaris untuk UMKM Indonesia. Kelola bisnis kamu lebih cerdas setiap hari."
+    />
+    <title>PoskoInsight — Dashboard UMKM Indonesia</title>
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="navbar__inner">
+        <a
+          href="index.html"
+          class="navbar__logo"
+          aria-label="PoskoInsight - Halaman utama"
+        >
+          <img
+            src="assets/logo/logo.png"
+            alt=""
+            class="navbar__logo-img"
+            width="36"
+            height="36"
+            aria-hidden="true"
+          />
+          <span class="navbar__logo-text">PoskoInsight</span>
+        </a>
+        <ul class="navbar__menu" role="list">
+          <li>
+            <a href="index.html" class="navbar__link active" aria-current="page"
+              >Beranda</a
+            >
+          </li>
+          <li><a href="product.html" class="navbar__link">Produk</a></li>
+          <li><a href="pricing.html" class="navbar__link">Pricing</a></li>
+          <li><a href="about.html" class="navbar__link">Tentang</a></li>
+          <li><a href="contact.html" class="navbar__link">Kontak</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="#" class="btn btn--primary btn--sm navbar__cta"
+            >Coba Gratis</a
+          >
+          <button
+            class="navbar__hamburger"
+            id="hamburger-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU DRAWER -->
+    <div
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu navigasi mobile"
+    >
+      <div class="mobile-menu__overlay" id="mobile-menu-overlay"></div>
+      <div class="mobile-menu__drawer">
+        <div class="mobile-menu__header">
+          <a href="index.html" class="mobile-menu__logo">
+            <img
+              src="assets/logo/logo.png"
+              alt=""
+              class="mobile-menu__logo-img"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            />
+            <span class="mobile-menu__logo-text">PoskoInsight</span>
+          </a>
+          <button
+            class="mobile-menu__close"
+            id="mobile-menu-close"
+            aria-label="Tutup menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-menu__nav" role="list">
+          <li>
+            <a href="index.html" class="mobile-menu__nav-link active"
+              >Beranda</a
+            >
+          </li>
+          <li>
+            <a href="product.html" class="mobile-menu__nav-link">Produk</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="mobile-menu__nav-link">Pricing</a>
+          </li>
+          <li>
+            <a href="about.html" class="mobile-menu__nav-link">Tentang</a>
+          </li>
+          <li>
+            <a href="contact.html" class="mobile-menu__nav-link">Kontak</a>
+          </li>
+        </ul>
+        <div class="mobile-menu__cta">
+          <a href="#" class="btn btn--primary btn--full">Coba Gratis 7 Hari</a>
+          <a href="contact.html" class="btn btn--outline btn--full"
+            >Hubungi Kami</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ===================== HERO ===================== -->
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" id="hero" aria-label="Hero section">
+        <div class="hero__bg-grid" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <div class="hero__eyebrow hero-animate">
+            <span class="hero__eyebrow-line"></span>
+            <span class="hero__eyebrow-text"
+              >PoskoInsight · Jakarta, Indonesia</span
+            >
+          </div>
+
+          <h1 class="hero__title hero-animate hero-animate--delay-1">
+            Kami membangun infrastruktur<br />
+            <span class="hero__title-accent">bisnis UMKM</span> Indonesia.
+          </h1>
+
+          <p class="hero__subtitle hero-animate hero-animate--delay-2">
+            Dari manajemen stok hingga analitik penjualan — PoskoInsight adalah
+            platform yang memungkinkan pelaku usaha kecil beroperasi dengan
+            standar profesional, tanpa biaya enterprise.
+          </p>
+
+          <div class="hero__actions hero-animate hero-animate--delay-3">
+            <a href="about.html" class="btn btn--primary btn--lg"
+              >Tentang Kami</a
+            >
+            <a href="features.html" class="btn btn--ghost btn--lg">
+              Lihat Platform
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12,5 19,12 12,19" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__meta hero-animate hero-animate--delay-4">
+            <div class="hero__meta-item">
+              <span class="hero__meta-value">500+</span>
+              <span class="hero__meta-label">UMKM Aktif</span>
+            </div>
+            <div class="hero__meta-divider" aria-hidden="true"></div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-value">6</span>
+              <span class="hero__meta-label">Modul Terintegrasi</span>
+            </div>
+            <div class="hero__meta-divider" aria-hidden="true"></div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-value">2025</span>
+              <span class="hero__meta-label">Didirikan</span>
+            </div>
+          </div>
+
+          <div
+            class="hero__scroll-hint hero-animate hero-animate--delay-4"
+            aria-hidden="true"
+          >
+            <div class="hero__scroll-line"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== STATS / COUNTER ===================== -->
+      <section class="stats-section" aria-label="Statistik PoskoInsight">
+        <div class="stats-section__inner">
+          <div class="stat-item fade-up">
+            <span class="stat-item__number">
+              <span data-counter="500" data-suffix="+">500+</span>
+            </span>
+            <span class="stat-item__label">UMKM Terbantu</span>
+          </div>
+          <div class="stat-item fade-up" data-delay="100">
+            <span class="stat-item__number">
+              <span data-counter="6">6</span>
+            </span>
+            <span class="stat-item__label">Modul Lengkap</span>
+          </div>
+          <div class="stat-item fade-up" data-delay="200">
+            <span class="stat-item__number">
+              99.9<span style="color: #f5a623">%</span>
+            </span>
+            <span class="stat-item__label">Uptime Terjamin</span>
+          </div>
+          <div class="stat-item fade-up" data-delay="300">
+            <span class="stat-item__number">
+              <span style="color: #f5a623">7</span> Hari
+            </span>
+            <span class="stat-item__label">Free Trial Penuh</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== NILAI PERUSAHAAN ===================== -->
+      <section
+        class="values-section"
+        aria-label="Nilai-nilai perusahaan PoskoInsight"
+      >
+        <div class="values-section__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Nilai Kami</span>
+            <h2 class="section-title">Prinsip yang Memandu Kami</h2>
+            <p class="section-subtitle">
+              Setiap keputusan yang kami buat — dari desain produk hingga
+              penetapan harga — berpijak pada nilai-nilai ini.
+            </p>
+          </div>
+          <div class="values-grid">
+            <div class="value-card fade-up">
+              <div class="value-card__icon">🎯</div>
+              <h3 class="value-card__title">Sederhana</h3>
+              <p class="value-card__desc">
+                Teknologi secanggih apapun tidak ada gunanya jika sulit dipakai.
+                Kami merancang setiap fitur agar bisa digunakan siapa saja —
+                tanpa pelatihan khusus.
+              </p>
+            </div>
+            <div class="value-card fade-up">
+              <div class="value-card__icon">🤝</div>
+              <h3 class="value-card__title">Terpercaya</h3>
+              <p class="value-card__desc">
+                Data bisnis kamu adalah aset paling berharga. Kami membangun
+                infrastruktur dengan standar keamanan tertinggi dan komitmen
+                uptime 99,9%.
+              </p>
+            </div>
+            <div class="value-card fade-up">
+              <div class="value-card__icon">💚</div>
+              <h3 class="value-card__title">Terjangkau</h3>
+              <p class="value-card__desc">
+                UMKM tidak seharusnya bayar mahal untuk software yang bagus.
+                Harga kami dirancang agar relevan dengan kondisi riil pelaku
+                usaha kecil Indonesia.
+              </p>
+            </div>
+            <div class="value-card fade-up">
+              <div class="value-card__icon">🇮🇩</div>
+              <h3 class="value-card__title">Lokal</h3>
+              <p class="value-card__desc">
+                Kami lahir di Indonesia, untuk Indonesia. Fitur, bahasa, dan
+                dukungan pelanggan kami disesuaikan penuh dengan konteks dan
+                kebutuhan UMKM lokal.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FITUR UNGGULAN ===================== -->
+      <!-- ===================== FITUR UNGGULAN ===================== -->
+      <section
+        class="features-section"
+        id="fitur"
+        aria-label="Fitur unggulan PoskoInsight"
+      >
+        <div class="features-section__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Fitur Produk</span>
+            <h2 class="section-title">6 Modul untuk Bisnis Kamu</h2>
+            <p class="section-subtitle">
+              Semua yang kamu butuhkan untuk mengelola penjualan dan inventaris
+              UMKM, tersedia dalam satu dashboard terintegrasi.
+            </p>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card fade-up">
+              <div class="feature-card__icon">📊</div>
+              <h3 class="feature-card__title">Overview Dashboard</h3>
+              <p class="feature-card__desc">
+                Ringkasan bisnis satu layar — Monthly Sales, target bulanan,
+                statistik produk, dan pencapaian harian.
+              </p>
+            </div>
+            <div class="feature-card fade-up">
+              <div class="feature-card__icon">💰</div>
+              <h3 class="feature-card__title">Sales Dashboard</h3>
+              <p class="feature-card__desc">
+                Total Revenue, Gross Profit, KPI grafik, revenue per kategori,
+                dan Top 5 Produk dalam donut chart interaktif.
+              </p>
+            </div>
+            <div class="feature-card fade-up">
+              <div class="feature-card__icon">📦</div>
+              <h3 class="feature-card__title">Inventory Dashboard</h3>
+              <p class="feature-card__desc">
+                Pantau SKU aktif, nilai stok, alert stok menipis &amp; mati,
+                Stock Movement, dan Inventory Turnover otomatis.
+              </p>
+            </div>
+            <div class="feature-card fade-up">
+              <div class="feature-card__icon">🏷️</div>
+              <h3 class="feature-card__title">Manajemen Produk</h3>
+              <p class="feature-card__desc">
+                Kelola daftar produk dengan SKU, kategori, harga jual, cost, dan
+                status badge Tersedia / Menipis / Habis.
+              </p>
+            </div>
+            <div class="feature-card fade-up">
+              <div class="feature-card__icon">🔄</div>
+              <h3 class="feature-card__title">Manajemen Transaksi</h3>
+              <p class="feature-card__desc">
+                Riwayat transaksi lengkap dengan filter status, tambah transaksi
+                baru, dan export data ke CSV kapan saja.
+              </p>
+            </div>
+            <div class="feature-card fade-up">
+              <div class="feature-card__icon">⚙️</div>
+              <h3 class="feature-card__title">Pengaturan & Billing</h3>
+              <p class="feature-card__desc">
+                Profil bisnis, manajemen subscription, dan riwayat invoice dalam
+                satu halaman pengaturan yang rapi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== HOW IT WORKS ===================== -->
+      <section class="how-section" aria-label="Cara kerja PoskoInsight">
+        <div class="how-section__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Cara Kerja</span>
+            <h2 class="section-title">Mulai dalam 3 Langkah Mudah</h2>
+            <p class="section-subtitle">
+              Tidak perlu keahlian teknis. Dari daftar hingga dashboard siap
+              pakai hanya dalam hitungan menit.
+            </p>
+          </div>
+
+          <div class="how-steps">
+            <div class="how-step fade-up">
+              <div class="how-step__number">1</div>
+              <h3 class="how-step__title">Daftar & Mulai Free Trial</h3>
+              <p class="how-step__desc">
+                Buat akun gratis dan dapatkan akses penuh ke semua 6 modul
+                selama 7 hari. Tanpa kartu kredit, tanpa komitmen.
+              </p>
+            </div>
+            <div class="how-step fade-up" data-delay="200">
+              <div class="how-step__number">2</div>
+              <h3 class="how-step__title">Input Produk & Transaksi</h3>
+              <p class="how-step__desc">
+                Tambahkan daftar produk beserta harga dan stok, lalu catat
+                setiap transaksi penjualan secara real-time.
+              </p>
+            </div>
+            <div class="how-step fade-up" data-delay="400">
+              <div class="how-step__number">3</div>
+              <h3 class="how-step__title">Pantau & Ambil Keputusan</h3>
+              <p class="how-step__desc">
+                Dashboard otomatis menghitung profit, perputaran stok, dan tren
+                penjualan — semua siap untuk kamu analisa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TESTIMONIAL ===================== -->
+      <section class="testimonial-section" aria-label="Testimoni pengguna">
+        <div class="testimonial-section__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Testimoni</span>
+            <h2 class="section-title">Kata Mereka yang Sudah Pakai</h2>
+          </div>
+
+          <div class="testimonial-carousel" id="testimonial-carousel">
+            <div class="testimonial-track" id="testimonial-track">
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <p class="testimonial-card__quote">
+                    Sebelum pakai PoskoInsight, saya catat stok manual di buku.
+                    Sekarang tinggal buka dashboard, langsung tahu produk mana
+                    yang hampir habis. Hemat waktu banget!
+                  </p>
+                  <div class="testimonial-card__author">
+                    <div class="testimonial-card__avatar" aria-hidden="true">
+                      S
+                    </div>
+                    <div>
+                      <div class="testimonial-card__name">Sari Dewi</div>
+                      <div class="testimonial-card__role">
+                        Pemilik Toko Sembako, Bekasi
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <p class="testimonial-card__quote">
+                    Fitur Sales Dashboard-nya detail banget. Saya bisa lihat
+                    gross profit per kategori produk, jadi tahu mana yang untung
+                    dan mana yang perlu dievaluasi. Sangat membantu keputusan
+                    bisnis.
+                  </p>
+                  <div class="testimonial-card__author">
+                    <div class="testimonial-card__avatar" aria-hidden="true">
+                      B
+                    </div>
+                    <div>
+                      <div class="testimonial-card__name">Budi Santoso</div>
+                      <div class="testimonial-card__role">
+                        Pengusaha Kuliner, Depok
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="testimonial-slide">
+                <div class="testimonial-card">
+                  <p class="testimonial-card__quote">
+                    Harganya sangat terjangkau untuk fitur sebanyak ini. UMKM
+                    kecil seperti saya pun bisa pakai tools yang biasanya cuma
+                    ada di perusahaan besar.
+                  </p>
+                  <div class="testimonial-card__author">
+                    <div class="testimonial-card__avatar" aria-hidden="true">
+                      R
+                    </div>
+                    <div>
+                      <div class="testimonial-card__name">Rina Maharani</div>
+                      <div class="testimonial-card__role">
+                        Online Shop Fashion, Bandung
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="testimonial-nav"
+              role="group"
+              aria-label="Navigasi testimoni"
+            >
+              <button
+                class="testimonial-arrow"
+                id="testimonial-prev"
+                aria-label="Testimoni sebelumnya"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+              </button>
+              <div
+                class="testimonial-dots"
+                id="testimonial-dots"
+                role="list"
+              ></div>
+              <button
+                class="testimonial-arrow"
+                id="testimonial-next"
+                aria-label="Testimoni berikutnya"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== VISI & MISI ===================== -->
+      <section
+        class="visi-section"
+        id="visi-misi"
+        aria-label="Visi dan Misi PoskoInsight"
+      >
+        <div class="visi-section__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Visi & Misi</span>
+            <h2 class="section-title">Ke Mana Kami Melangkah</h2>
+            <p class="section-subtitle">
+              Roadmap ambisius kami dibangun di atas komitmen nyata — bukan
+              sekadar angka, tapi dampak yang bisa dirasakan pelaku UMKM
+              Indonesia.
+            </p>
+          </div>
+
+          <div class="visi-timeline">
+            <!-- Jangka Pendek -->
+            <div class="visi-item fade-up">
+              <div class="visi-item__marker">
+                <div class="visi-item__dot"></div>
+                <div class="visi-item__line"></div>
+              </div>
+              <div class="visi-item__body">
+                <div class="visi-item__tag">Jangka Pendek · 2026</div>
+                <h3 class="visi-item__title">30 UMKM Aktif di JABODETABEK</h3>
+                <p class="visi-item__vision">
+                  Menjadi platform SaaS manajemen bisnis pilihan 30 UMKM aktif
+                  di wilayah JABODETABEK dengan tingkat retensi pengguna minimal
+                  80% pada akhir tahun 2026.
+                </p>
+                <ul class="visi-item__missions">
+                  <li>
+                    Meluncurkan MVP StockPas dengan fitur inti manajemen stok,
+                    pencatatan penjualan, dashboard analitik, dan forecasting
+                    pada Q3 2026.
+                  </li>
+                  <li>
+                    Menjalankan program onboarding dan pendampingan langsung
+                    untuk mencapai tingkat kepuasan pengguna di atas 85%
+                    berdasarkan survei kuartalan.
+                  </li>
+                  <li>
+                    Membangun model bisnis langganan di bawah Rp300.000/bulan
+                    agar terjangkau oleh segmen UMKM mikro dan kecil sejak tahap
+                    awal operasional.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Jangka Menengah -->
+            <div class="visi-item fade-up" data-delay="150">
+              <div class="visi-item__marker">
+                <div class="visi-item__dot visi-item__dot--blue"></div>
+                <div class="visi-item__line"></div>
+              </div>
+              <div class="visi-item__body">
+                <div class="visi-item__tag visi-item__tag--blue">
+                  Jangka Menengah · 2028
+                </div>
+                <h3 class="visi-item__title">
+                  100 UMKM di Kota-Kota Besar Jawa
+                </h3>
+                <p class="visi-item__vision">
+                  Menjadi salah satu platform SaaS UMKM terkemuka di Pulau Jawa
+                  dengan basis pengguna aktif sebanyak 100 UMKM yang tersebar di
+                  kota-kota besar pada akhir 2028.
+                </p>
+                <ul class="visi-item__missions">
+                  <li>
+                    Mengembangkan fitur lanjutan StockPas — termasuk laporan
+                    keuangan otomatis — guna mendukung pertumbuhan hingga 100
+                    pengguna aktif di Pulau Jawa.
+                  </li>
+                  <li>
+                    Membuka kemitraan strategis dengan minimal 5 komunitas UMKM
+                    dan koperasi di Jakarta, Bandung, Surabaya, dan Semarang
+                    untuk mempercepat akuisisi pengguna.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Jangka Panjang -->
+            <div class="visi-item visi-item--last fade-up" data-delay="300">
+              <div class="visi-item__marker">
+                <div class="visi-item__dot visi-item__dot--dark"></div>
+              </div>
+              <div class="visi-item__body">
+                <div class="visi-item__tag visi-item__tag--dark">
+                  Jangka Panjang · 2035
+                </div>
+                <h3 class="visi-item__title">
+                  1.000 Pengguna Aktif di Seluruh Indonesia
+                </h3>
+                <p class="visi-item__vision">
+                  Menjadi platform SaaS manajemen bisnis UMKM terkemuka di
+                  Indonesia dengan 1.000 pengguna aktif yang tersebar di seluruh
+                  provinsi pada tahun 2035.
+                </p>
+                <ul class="visi-item__missions">
+                  <li>
+                    Melakukan ekspansi pemasaran StockPas ke seluruh provinsi,
+                    menargetkan minimal 150 pengguna aktif baru per tahun mulai
+                    2030 hingga 2035.
+                  </li>
+                  <li>
+                    Membangun ekosistem fitur yang komprehensif — mencakup
+                    integrasi layanan keuangan, logistik, dan pemasaran digital
+                    dalam satu platform pada tahun 2032.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CTA BANNER ===================== -->
+      <section class="cta-banner" aria-label="Call to action">
+        <div class="cta-banner__inner fade-up">
+          <h2 class="cta-banner__title">Siap Kelola Bisnis Lebih Cerdas?</h2>
+          <p class="cta-banner__subtitle">
+            Bergabung dengan 500+ UMKM yang sudah merasakan manfaat
+            PoskoInsight. Mulai gratis hari ini.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="#" class="btn btn--primary btn--lg"
+              >Mulai Free Trial 7 Hari</a
+            >
+            <a href="contact.html" class="btn btn--outline btn--lg"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" aria-label="Footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div>
+            <a href="index.html" class="footer__brand-logo">
+              <img
+                src="assets/logo/logo.png"
+                alt=""
+                width="28"
+                height="28"
+                aria-hidden="true"
+              />
+              <span class="footer__brand-name">PoskoInsight</span>
+            </a>
+            <p class="footer__brand-desc">
+              Platform dashboard penjualan dan inventaris yang dirancang khusus
+              untuk UMKM Indonesia. Kelola bisnis lebih cerdas setiap hari.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Produk</h3>
+            <ul class="footer__links">
+              <li><a href="features.html" class="footer__link">Fitur</a></li>
+              <li><a href="pricing.html" class="footer__link">Pricing</a></li>
+              <li><a href="#" class="footer__link">Changelog</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Perusahaan</h3>
+            <ul class="footer__links">
+              <li>
+                <a href="about.html" class="footer__link">Tentang Kami</a>
+              </li>
+              <li><a href="blog.html" class="footer__link">Blog</a></li>
+              <li><a href="contact.html" class="footer__link">Kontak</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Legal</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Privacy Policy</a></li>
+              <li><a href="#" class="footer__link">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2025 PoskoInsight. Hak cipta dilindungi.</p>
+          <p class="footer__team">
+            Dibuat dengan ❤️ oleh Tim Kelompok PoskoInsight
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/counter.js"></script>
+    <script src="js/carousel.js"></script>
+  </body>
+</html>
