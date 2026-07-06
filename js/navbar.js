@@ -92,15 +92,16 @@
 
   // ── Active Link ──
   function setActiveLink() {
-    const currentPath =
-      window.location.pathname.split("/").pop() || "index.html";
+    const currentPath = (
+      window.location.pathname.split("/").pop() || "index.html"
+    ).toLowerCase();
     const allLinks = document.querySelectorAll(
       ".navbar__link, .mobile-menu__nav-link",
     );
     allLinks.forEach((link) => {
       const href = link.getAttribute("href");
       if (!href) return;
-      const linkFile = href.split("/").pop();
+      const linkFile = href.split("/").pop().toLowerCase();
       const isActive =
         linkFile === currentPath ||
         (currentPath === "" && linkFile === "index.html");

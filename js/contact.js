@@ -79,22 +79,55 @@
       // ── DUMMY SUBMIT ──
       // Form belum terhubung ke backend apa pun. Ini cuma simulasi UI.
       var submitBtn = form.querySelector(".contact-form__submit");
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.style.opacity = "0.7";
-      }
 
-      setTimeout(function () {
-        if (successBox) {
-          successBox.hidden = false;
-          successBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.style.opacity = "0.7";
+}
+
+var formData = new FormData(form);
+
+fetch("../backend/contact.php", {
+    method: "POST",
+    body: formData
+})
+.then(function(response){
+    return response.json();
+})
+.then(function(result){
+    console.log(result);
+    if(result.success){
+
+        if(successBox){
+            successBox.hidden = false;
+            successBox.scrollIntoView({
+                behavior:"smooth",
+                block:"nearest"
+            });
         }
+
         form.reset();
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.style.opacity = "";
-        }
-      }, 500);
+
+    }else{
+
+        alert(result.message);
+
+    }
+
+})
+.catch(function(){
+
+    alert("Terjadi kesalahan saat mengirim data.");
+
+})
+.finally(function(){
+
+    if(submitBtn){
+        submitBtn.disabled = false;
+        submitBtn.style.opacity = "";
+    }
+
+});
     });
   }
 

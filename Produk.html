@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Produk PoskoInsight - platform dashboard penjualan dan inventaris yang membantu UMKM memantau stok, transaksi, dan pertumbuhan bisnis dalam satu tempat."
+    />
+    <title>Produk - PoskoInsight</title>
+    <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
+    <link rel="stylesheet" href="css/pages/product.css" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="navbar__inner">
+        <a
+          href="index.html"
+          class="navbar__logo"
+          aria-label="PoskoInsight - Halaman utama"
+        >
+          <img
+            src="assets/logo/logo.png"
+            alt=""
+            class="navbar__logo-img"
+            width="36"
+            height="36"
+            aria-hidden="true"
+          />
+          <span class="navbar__logo-text">PoskoInsight</span>
+        </a>
+        <ul class="navbar__menu" role="list">
+          <li><a href="index.html" class="navbar__link">Beranda</a></li>
+          <li>
+            <a href="Produk.html" class="navbar__link active" aria-current="page"
+              >Produk</a
+            >
+          </li>
+          <li><a href="pricing.html" class="navbar__link">Pricing</a></li>
+          <li><a href="about.html" class="navbar__link">Tentang</a></li>
+          <li><a href="contact.html" class="navbar__link">Kontak</a></li>
+        </ul>
+        <div class="navbar__actions">
+          <a href="pricing.html" class="btn btn--primary btn--sm navbar__cta"
+            >Coba Gratis</a
+          >
+          <button
+            class="navbar__hamburger"
+            id="hamburger-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+            <span class="navbar__hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu navigasi mobile"
+    >
+      <div class="mobile-menu__overlay" id="mobile-menu-overlay"></div>
+      <div class="mobile-menu__drawer">
+        <div class="mobile-menu__header">
+          <a href="index.html" class="mobile-menu__logo">
+            <img
+              src="assets/logo/logo.png"
+              alt=""
+              class="mobile-menu__logo-img"
+              width="28"
+              height="28"
+              aria-hidden="true"
+            />
+            <span class="mobile-menu__logo-text">PoskoInsight</span>
+          </a>
+          <button
+            class="mobile-menu__close"
+            id="mobile-menu-close"
+            aria-label="Tutup menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-menu__nav" role="list">
+          <li>
+            <a href="index.html" class="mobile-menu__nav-link">Beranda</a>
+          </li>
+          <li>
+            <a href="Produk.html" class="mobile-menu__nav-link active">Produk</a>
+          </li>
+          <li>
+            <a href="pricing.html" class="mobile-menu__nav-link">Pricing</a>
+          </li>
+          <li>
+            <a href="about.html" class="mobile-menu__nav-link">Tentang</a>
+          </li>
+          <li>
+            <a href="contact.html" class="mobile-menu__nav-link">Kontak</a>
+          </li>
+        </ul>
+        <div class="mobile-menu__cta">
+          <a href="pricing.html" class="btn btn--primary btn--full"
+            >Coba Gratis 7 Hari</a
+          >
+          <a href="contact.html" class="btn btn--outline btn--full"
+            >Hubungi Kami</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <section
+        class="product-hero overflow-guard"
+        id="hero"
+        aria-label="Produk PoskoInsight"
+      >
+        <div class="product-hero__bg-grid" aria-hidden="true"></div>
+        <div
+          class="product-hero__glow product-hero__glow--left"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="product-hero__glow product-hero__glow--right"
+          aria-hidden="true"
+        ></div>
+        <div class="product-hero__inner">
+          <div class="product-hero__content">
+            <div class="product-hero__eyebrow hero-animate">
+              <span class="product-hero__eyebrow-line"></span>
+              <span class="product-hero__eyebrow-text"
+                >Produk unggulan PoskoInsight</span
+              >
+            </div>
+
+            <h1 class="product-hero__title hero-animate hero-animate--delay-1">
+              Satu dashboard untuk
+              <span class="product-hero__title-accent"
+                >stok, penjualan, dan keputusan bisnis</span
+              >
+              yang lebih cepat.
+            </h1>
+
+            <p class="product-hero__subtitle hero-animate hero-animate--delay-2">
+              PoskoInsight membantu UMKM mengubah data harian menjadi aksi yang
+              nyata. Dari pantau target bulanan sampai cek produk menipis,
+              semuanya terlihat jelas, rapi, dan siap dipakai tim operasional.
+            </p>
+
+            <div
+              class="product-hero__actions hero-animate hero-animate--delay-3"
+            >
+              <a href="pricing.html" class="btn btn--primary btn--lg"
+                >Lihat Harga</a
+              >
+              <a href="contact.html" class="btn btn--ghost btn--lg"
+                >Jadwalkan Demo</a
+              >
+            </div>
+
+            <div
+              class="product-hero__pills hero-animate hero-animate--delay-4"
+            >
+              <span class="product-pill">Realtime monitoring</span>
+              <span class="product-pill">6 modul terhubung</span>
+              <span class="product-pill">Siap dipakai UMKM</span>
+            </div>
+          </div>
+
+          <div
+            class="product-slider scale-up"
+            id="product-slider"
+            aria-label="Showcase dashboard PoskoInsight"
+            tabindex="0"
+          >
+            <div class="product-slider__viewport">
+              <div class="product-slider__track" id="product-slider-track">
+                <article
+                  class="product-slide"
+                  data-slide-tag="Overview Dashboard"
+                  data-slide-title="Lihat target, penjualan bulanan, dan statistik produk dari satu tampilan."
+                  data-slide-text="Tampilan overview dirancang agar owner bisa langsung tahu kondisi bisnis tanpa pindah antar menu."
+                >
+                  <div class="product-slide__frame">
+                    <img
+                      src="assets/product/overview-dashboard.png"
+                      alt="Overview dashboard PoskoInsight dengan kartu ringkasan, grafik penjualan bulanan, dan statistik target."
+                    />
+                    <span class="product-slide__badge">Overview Dashboard</span>
+                    <div class="product-slide__overlay">
+                      <strong>Daily command center</strong>
+                      <span
+                        >Target, sales, dan statistik produk terlihat dalam
+                        sekali lihat.</span
+                      >
+                    </div>
+                  </div>
+                </article>
+
+                <article
+                  class="product-slide"
+                  data-slide-tag="Sales Dashboard"
+                  data-slide-title="Pantau revenue, gross profit, kategori terlaris, dan produk terbaik dengan visual yang mudah dibaca."
+                  data-slide-text="Dashboard sales membantu tim mengetahui performa bulanan dan area yang paling cepat menghasilkan profit."
+                >
+                  <div class="product-slide__frame">
+                    <img
+                      src="assets/product/sales-dashboard.png"
+                      alt="Sales dashboard PoskoInsight dengan kartu revenue, grafik tren bulanan, bar chart kategori, dan donut chart top produk."
+                    />
+                    <span class="product-slide__badge">Sales Dashboard</span>
+                    <div class="product-slide__overlay">
+                      <strong>Profit lebih terbaca</strong>
+                      <span
+                        >Revenue, gross profit, dan produk terlaris tersaji
+                        dalam grafik yang rapi.</span
+                      >
+                    </div>
+                  </div>
+                </article>
+
+                <article
+                  class="product-slide"
+                  data-slide-tag="Manajemen Produk"
+                  data-slide-title="Kelola SKU, kategori, stok, cost, dan status produk tanpa spreadsheet yang berantakan."
+                  data-slide-text="Semua data produk tersusun dalam tabel yang cepat dipindai sehingga tim bisa lebih fokus ke operasional."
+                >
+                  <div class="product-slide__frame">
+                    <img
+                      src="assets/product/product-management.png"
+                      alt="Halaman manajemen produk PoskoInsight dengan tabel SKU, kategori, stok, harga, dan status ketersediaan."
+                    />
+                    <span class="product-slide__badge">Manajemen Produk</span>
+                    <div class="product-slide__overlay">
+                      <strong>Stok lebih terkendali</strong>
+                      <span
+                        >Produk habis, menipis, dan tersedia langsung terbaca
+                        dari satu tabel kerja.</span
+                      >
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="product-slider__footer">
+              <div class="product-slider__meta" aria-live="polite">
+                <span class="product-slider__tag" id="product-slider-tag"></span>
+                <h2 class="product-slider__title" id="product-slider-title"></h2>
+                <p class="product-slider__text" id="product-slider-text"></p>
+              </div>
+
+              <div class="product-slider__controls">
+                <button
+                  class="product-slider__arrow"
+                  id="product-slider-prev"
+                  aria-label="Slide sebelumnya"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <polyline points="15,18 9,12 15,6"></polyline>
+                  </svg>
+                </button>
+                <div
+                  class="product-slider__dots"
+                  id="product-slider-dots"
+                  role="tablist"
+                  aria-label="Navigasi showcase produk"
+                ></div>
+                <button
+                  class="product-slider__arrow"
+                  id="product-slider-next"
+                  aria-label="Slide berikutnya"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <polyline points="9,18 15,12 9,6"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-proof" aria-label="Keunggulan utama PoskoInsight">
+        <div class="product-proof__inner">
+          <div class="product-proof__card fade-up">
+            <span class="product-proof__value">500+</span>
+            <span class="product-proof__label"
+              >UMKM aktif memakai pendekatan dashboard yang sama</span
+            >
+          </div>
+          <div class="product-proof__card fade-up" data-delay="100">
+            <span class="product-proof__value">6 modul</span>
+            <span class="product-proof__label"
+              >Terhubung dari overview sampai transaksi dan pengaturan</span
+            >
+          </div>
+          <div class="product-proof__card fade-up" data-delay="200">
+            <span class="product-proof__value">1 alur</span>
+            <span class="product-proof__label"
+              >Lebih sedikit buka spreadsheet, lebih banyak ambil keputusan</span
+            >
+          </div>
+          <div class="product-proof__card fade-up" data-delay="300">
+            <span class="product-proof__value">Status live</span>
+            <span class="product-proof__label"
+              >Produk habis, menipis, dan performa kategori langsung terlihat</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="product-benefits" aria-label="Manfaat produk">
+        <div class="product-benefits__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Kenapa PoskoInsight</span>
+            <h2 class="section-title">
+              Dirancang untuk ritme kerja UMKM yang serba cepat
+            </h2>
+            <p class="section-subtitle">
+              Halaman, angka, dan status dibuat mudah dipindai agar owner dan
+              tim bisa tahu prioritas hari ini tanpa perlu analisis yang rumit.
+            </p>
+          </div>
+
+          <div class="product-benefits__grid">
+            <article class="product-benefit-card fade-up">
+              <div class="product-benefit-card__icon">01</div>
+              <h3 class="product-benefit-card__title">
+                Lebih cepat tahu kondisi bisnis
+              </h3>
+              <p class="product-benefit-card__desc">
+                Dashboard utama merangkum target, sales, statistik, dan produk
+                aktif supaya keputusan operasional tidak menunggu rekap manual.
+              </p>
+            </article>
+
+            <article class="product-benefit-card fade-up" data-delay="100">
+              <div class="product-benefit-card__icon">02</div>
+              <h3 class="product-benefit-card__title">
+                Profit dan kategori paling sehat lebih terlihat
+              </h3>
+              <p class="product-benefit-card__desc">
+                Tim bisa memantau revenue, gross profit, dan distribusi produk
+                tanpa harus menyusun laporan sendiri setiap minggu.
+              </p>
+            </article>
+
+            <article class="product-benefit-card fade-up" data-delay="200">
+              <div class="product-benefit-card__icon">03</div>
+              <h3 class="product-benefit-card__title">
+                Kontrol stok jadi lebih disiplin
+              </h3>
+              <p class="product-benefit-card__desc">
+                Status tersedia, menipis, dan habis langsung muncul di tabel
+                produk sehingga replenishment bisa dilakukan lebih cepat.
+              </p>
+            </article>
+
+            <article class="product-benefit-card fade-up" data-delay="300">
+              <div class="product-benefit-card__icon">04</div>
+              <h3 class="product-benefit-card__title">
+                Tetap nyaman dipakai tim non teknis
+              </h3>
+              <p class="product-benefit-card__desc">
+                Visual yang bersih dan alur yang konsisten memudahkan owner,
+                admin toko, dan staf operasional bekerja dari halaman yang sama.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-modules" aria-label="Modul produk">
+        <div class="product-modules__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Modul Utama</span>
+            <h2 class="section-title">
+              Tiga tampilan yang paling sering dipakai tim
+            </h2>
+            <p class="section-subtitle">
+              Setiap modul dirancang untuk menjawab pertanyaan bisnis yang
+              berbeda, tetapi tetap terasa sebagai satu sistem yang utuh.
+            </p>
+          </div>
+
+          <div class="product-modules__grid">
+            <article class="product-module-card fade-up">
+              <div class="product-module-card__media">
+                <img
+                  src="assets/product/overview-dashboard.png"
+                  alt="Preview overview dashboard PoskoInsight"
+                />
+              </div>
+              <div class="product-module-card__body">
+                <span class="product-module-card__tag">Overview</span>
+                <h3 class="product-module-card__title">
+                  Mulai hari kerja dari dashboard utama
+                </h3>
+                <ul class="product-module-card__list">
+                  <li>Ringkasan jumlah produk dan kategori aktif</li>
+                  <li>Grafik monthly sales dan statistik target</li>
+                  <li>Tampilan cepat untuk owner yang butuh status bisnis hari ini</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="product-module-card fade-up" data-delay="100">
+              <div class="product-module-card__media">
+                <img
+                  src="assets/product/sales-dashboard.png"
+                  alt="Preview sales dashboard PoskoInsight"
+                />
+              </div>
+              <div class="product-module-card__body">
+                <span class="product-module-card__tag">Sales Analytics</span>
+                <h3 class="product-module-card__title">
+                  Baca pertumbuhan tanpa buka spreadsheet tambahan
+                </h3>
+                <ul class="product-module-card__list">
+                  <li>Total revenue, average order value, dan gross profit</li>
+                  <li>Tren bulanan untuk evaluasi performa penjualan</li>
+                  <li>Kategori dan top produk yang paling mendorong omzet</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="product-module-card fade-up" data-delay="200">
+              <div class="product-module-card__media">
+                <img
+                  src="assets/product/product-management.png"
+                  alt="Preview manajemen produk PoskoInsight"
+                />
+              </div>
+              <div class="product-module-card__body">
+                <span class="product-module-card__tag">Product Ops</span>
+                <h3 class="product-module-card__title">
+                  Atur katalog dan stok dalam satu tabel kerja
+                </h3>
+                <ul class="product-module-card__list">
+                  <li>Kelola SKU, kategori, harga, cost, dan minimum stock</li>
+                  <li>Status stok mudah dibaca untuk tim gudang dan kasir</li>
+                  <li>Aksi edit, hapus, dan pemantauan produk lebih terstruktur</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-flow" aria-label="Cara kerja produk">
+        <div class="product-flow__inner">
+          <div class="section-header fade-up">
+            <span class="section-label">Alur Kerja</span>
+            <h2 class="section-title">
+              Cara produk ini membantu tim bergerak lebih rapi
+            </h2>
+            <p class="section-subtitle">
+              Dari input data sampai evaluasi performa, alurnya sederhana dan
+              cocok untuk kebiasaan kerja UMKM yang ingin cepat.
+            </p>
+          </div>
+
+          <div class="product-flow__steps">
+            <article class="product-flow-step fade-up">
+              <div class="product-flow-step__number">1</div>
+              <h3 class="product-flow-step__title">
+                Masukkan produk dan kategori
+              </h3>
+              <p class="product-flow-step__desc">
+                Tim mulai dari data dasar seperti SKU, harga, cost, dan stok
+                minimum agar sistem bisa membaca kondisi inventaris dengan benar.
+              </p>
+            </article>
+
+            <article class="product-flow-step fade-up" data-delay="100">
+              <div class="product-flow-step__number">2</div>
+              <h3 class="product-flow-step__title">
+                Catat transaksi dan pantau performa
+              </h3>
+              <p class="product-flow-step__desc">
+                Begitu data penjualan berjalan, dashboard sales dan overview
+                langsung memberi gambaran tren bisnis tanpa menunggu rekap manual.
+              </p>
+            </article>
+
+            <article class="product-flow-step fade-up" data-delay="200">
+              <div class="product-flow-step__number">3</div>
+              <h3 class="product-flow-step__title">
+                Ambil keputusan dari satu sumber data
+              </h3>
+              <p class="product-flow-step__desc">
+                Owner bisa menentukan restock, fokus kategori, dan evaluasi target
+                bulanan dari tampilan yang sama dengan tim operasional.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-impact" aria-label="Dampak yang dirasakan pengguna">
+        <div class="product-impact__inner">
+          <div class="product-impact__content slide-in-left">
+            <span class="section-label">Dampak Nyata</span>
+            <h2 class="product-impact__title">
+              Dibuat untuk mempersingkat jarak antara data dan tindakan.
+            </h2>
+            <p class="product-impact__desc">
+              PoskoInsight bukan sekadar halaman cantik. Produk ini dirancang
+              agar tim bisa melihat apa yang perlu dijual lebih agresif, produk
+              mana yang perlu di-restock, dan target mana yang mulai tertinggal.
+            </p>
+            <a href="contact.html" class="btn btn--primary btn--lg"
+              >Minta Demo Produk</a
+            >
+          </div>
+
+          <div class="product-impact__grid slide-in-right">
+            <article class="product-impact-card">
+              <span class="product-impact-card__label">Untuk owner</span>
+              <strong class="product-impact-card__value">Lebih tenang</strong>
+              <p class="product-impact-card__desc">
+                Karena kondisi bisnis harian bisa dicek cepat tanpa menunggu
+                laporan manual dari tim.
+              </p>
+            </article>
+
+            <article class="product-impact-card">
+              <span class="product-impact-card__label">Untuk admin</span>
+              <strong class="product-impact-card__value">Lebih rapi</strong>
+              <p class="product-impact-card__desc">
+                Data produk, stok, dan transaksi tidak tercecer di banyak file
+                yang sulit disinkronkan.
+              </p>
+            </article>
+
+            <article class="product-impact-card">
+              <span class="product-impact-card__label">Untuk bisnis</span>
+              <strong class="product-impact-card__value">Lebih siap tumbuh</strong>
+              <p class="product-impact-card__desc">
+                Karena keputusan pembelian stok dan evaluasi penjualan punya
+                dasar data yang lebih konsisten.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-banner overflow-guard" aria-label="Call to action">
+        <div class="cta-banner__inner fade-up">
+          <h2 class="cta-banner__title">
+            Siap promosikan bisnis dengan sistem yang lebih rapi?
+          </h2>
+          <p class="cta-banner__subtitle">
+            Coba PoskoInsight untuk melihat bagaimana dashboard yang tepat bisa
+            membantu tim bekerja lebih cepat dan lebih percaya diri.
+          </p>
+          <div class="cta-banner__actions">
+            <a href="pricing.html" class="btn btn--primary btn--lg"
+              >Mulai Free Trial 7 Hari</a
+            >
+            <a href="contact.html" class="btn btn--outline btn--lg"
+              >Hubungi Sales</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" aria-label="Footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div>
+            <a href="index.html" class="footer__brand-logo">
+              <img
+                src="assets/logo/logo.png"
+                alt=""
+                width="28"
+                height="28"
+                aria-hidden="true"
+              />
+              <span class="footer__brand-name">PoskoInsight</span>
+            </a>
+            <p class="footer__brand-desc">
+              Platform dashboard penjualan dan inventaris yang dirancang khusus
+              untuk UMKM Indonesia. Kelola bisnis lebih cerdas setiap hari.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Produk</h3>
+            <ul class="footer__links">
+              <li><a href="Produk.html" class="footer__link">Fitur Produk</a></li>
+              <li><a href="pricing.html" class="footer__link">Pricing</a></li>
+              <li><a href="contact.html" class="footer__link">Jadwalkan Demo</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Perusahaan</h3>
+            <ul class="footer__links">
+              <li><a href="about.html" class="footer__link">Tentang Kami</a></li>
+              <li><a href="contact.html" class="footer__link">Kontak</a></li>
+              <li><a href="index.html" class="footer__link">Beranda</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__col-title">Legal</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Privacy Policy</a></li>
+              <li><a href="#" class="footer__link">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copy">© 2025 PoskoInsight. Hak cipta dilindungi.</p>
+          <p class="footer__team">Dibuat oleh Tim PoskoInsight</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/navbar.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/product-slider.js"></script>
+  </body>
+</html>

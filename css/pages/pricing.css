@@ -72,7 +72,7 @@
   margin: 0 auto;
   padding: 100px var(--space-6) 80px;
   width: 100%;
-  display: flex;
+  display: flex;  
   flex-direction: column;
   align-items: center;
   text-align: center;
@@ -536,23 +536,49 @@
 }
 
 @media (max-width: 768px) {
-  .pricing-hero__inner {
-    padding: 72px var(--space-4) 64px;
+  .pricing-hero {
+    padding-top: calc(var(--navbar-height) + var(--space-2));
   }
+
+  .pricing-hero__inner {
+    padding: 88px var(--space-4) 120px;
+    gap: var(--space-5);
+  }
+
   .pricing-main__inner {
     padding: 0 var(--space-4);
-    transform: translateY(-24px);
+    transform: none;
+    margin-top: 0;
   }
+
   .pricing-card {
     padding: var(--space-8) var(--space-5);
   }
+
   .billing-toggle {
     gap: var(--space-3);
     padding: var(--space-2) var(--space-4);
+    margin-top: 20px;
   }
 }
 
 @media (max-width: 480px) {
+  .pricing-hero__inner {
+    padding: 96px var(--space-4) 112px;
+  }
+
+  .pricing-hero__title {
+    line-height: 1.12;
+  }
+
+  .pricing-main__inner {
+    margin-top: 0;
+  }
+
+  .billing-toggle {
+    margin-bottom: var(--space-6);
+  }
+
   .trust-section__inner {
     grid-template-columns: 1fr;
     gap: var(--space-8);
